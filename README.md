@@ -1,6 +1,7 @@
 # EPI-GRAPH: an independent reproduction attempt on CHB-MIT
 
 This repository is an **independent reproduction** of the method described in:
+This repository documents an independent reproduction attempt of the EPI-GRAPH method described in our published paper. The implementation was reconstructed from the paper's methodological description and evaluated using the publicly available CHB-MIT Scalp EEG Database.
 
 > B. William, M. Munwer, R. Haider, A. Rauf, M. Hussain. "EPI-GRAPH: An Adaptive and Explainable Graph Neural Network Framework for Personalized Epileptic Seizure Prediction Using EEG Signals." *The Asian Bulletin of Big Data Management* 6(1):582-597, 2026. doi:[10.62019/grjjx660](https://doi.org/10.62019/grjjx660)
 

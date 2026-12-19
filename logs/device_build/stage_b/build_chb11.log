@@ -1,0 +1,58 @@
+chb11_01.edf: windows=899 pre=0 inter=899 invalid=0
+chb11_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_09.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb11_10.edf; re-run to resume
+chb11_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_11.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_13.edf: windows=900 pre=0 inter=900 invalid=0
+Killed
+chb11_14.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_15.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_16.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_17.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_18.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_19.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_24.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_25.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_26.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_27.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_53.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_54.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb11_55.edf; re-run to resume
+chb11_55.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_56.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_58.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_60.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_61.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_62.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_63.edf: windows=900 pre=0 inter=900 invalid=0
+chb11_82.edf: windows=900 pre=0 inter=0 invalid=0
+chb11_92.edf: windows=900 pre=449 inter=0 invalid=0
+chb11_99.edf: windows=714 pre=288 inter=0 invalid=0
+{
+ "windows_saved": 29536,
+ "preictal": 737,
+ "interictal": 28799,
+ "edges_per_graph": {
+  "mean": 8.349810400866739,
+  "min": 2,
+  "max": 126,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

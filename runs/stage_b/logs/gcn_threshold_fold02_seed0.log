@@ -1,0 +1,5 @@
+M_Global: epochs 11 selected 1 time 119s
+S1: epochs 17 sel 17 fallback True time 1s test f1 0.1505283588527065
+S2: epochs 10 sel 10 fallback True time 1s test f1 0.12422792518486299
+S4: epochs 3 sel 3 fallback True time 1s test f1 0.08688127379716165
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gcn_threshold/fold02_seed0.json

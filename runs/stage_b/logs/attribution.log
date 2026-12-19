@@ -1,0 +1,81 @@
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/analysis/stage_b_attribution.py:60: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  mg = GlobalGAT(); mg.load_state_dict(torch.load(rdir / f"{stem}_mglobal.pt")); v, ns = subject_seed_map(mg, subj, std, None)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/analysis/stage_b_attribution.py:66: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(rdir / f"{stem}_{ch}.pt")); nodes = r["strategies"][ch].get("nodes")
+fold00_seed0 chb01+chb21 S4 4
+fold00_seed1 chb01+chb21 S4 4
+fold00_seed2 chb01+chb21 S4 4
+fold01_seed0 chb02 S4 1
+fold01_seed1 chb02 S4 1
+fold01_seed2 chb02 S4 1
+fold02_seed0 chb03 S4 3
+fold02_seed1 chb03 S4 3
+fold02_seed2 chb03 S4 3
+fold03_seed0 chb04 S4 1
+fold03_seed1 chb04 S4 1
+fold03_seed2 chb04 S4 1
+fold04_seed0 chb05 S4 2
+fold04_seed1 chb05 S4 2
+fold04_seed2 chb05 S4 2
+fold05_seed0 chb06 S4 5
+fold05_seed1 chb06 S4 5
+fold05_seed2 chb06 S4 5
+fold07_seed0 chb08 S4 2
+fold07_seed1 chb08 S4 2
+fold08_seed0 chb09 S4 2
+fold08_seed1 chb09 S4 2
+fold08_seed2 chb09 S4 2
+fold09_seed0 chb10 S4 3
+fold09_seed1 chb10 S4 3
+fold09_seed2 chb10 S4 3
+fold10_seed0 chb11 S4 1
+fold10_seed1 chb11 S4 1
+fold10_seed2 chb11 S4 1
+fold11_seed0 chb12 S4 4
+fold12_seed0 chb13 S4 1
+fold13_seed0 chb14 S4 2
+fold13_seed1 chb14 S4 2
+fold14_seed0 chb15 S4 4
+fold14_seed1 chb15 S4 4
+fold14_seed2 chb15 S4 4
+fold15_seed0 chb16 S4 1
+fold15_seed1 chb16 S4 1
+fold15_seed2 chb16 S4 1
+fold16_seed0 chb17 S4 1
+fold16_seed1 chb17 S4 1
+fold16_seed2 chb17 S4 1
+fold17_seed0 chb18 S4 1
+fold17_seed1 chb18 S4 1
+fold17_seed2 chb18 S4 1
+fold18_seed0 chb19 S4 1
+fold18_seed1 chb19 S4 1
+fold18_seed2 chb19 S4 1
+fold19_seed0 chb20 S3 2
+fold19_seed1 chb20 S3 2
+fold19_seed2 chb20 S3 2
+fold20_seed0 chb22 S4 1
+fold20_seed1 chb22 S4 1
+fold20_seed2 chb22 S4 1
+fold21_seed0 chb23 S4 2
+fold21_seed1 chb23 S4 2
+fold21_seed2 chb23 S4 2
+{
+ "deployed": {
+  "claim (Published)": "Fp1, Fp2 and F7 had the highest scores in most patients",
+  "subjects_with_electrode_in_top3 (Reproduced)": {
+   "FP1": 1,
+   "FP2": 2,
+   "F7": 2
+  },
+  "subjects_with_all_three_in_top3": 1
+ },
+ "zero_shot": {
+  "claim (Published)": "Fp1, Fp2 and F7 had the highest scores in most patients",
+  "subjects_with_electrode_in_top3 (Reproduced)": {
+   "FP1": 2,
+   "FP2": 3,
+   "F7": 2
+  },
+  "subjects_with_all_three_in_top3": 2
+ }
+}

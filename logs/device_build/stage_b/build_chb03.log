@@ -1,0 +1,66 @@
+chb03_01.edf: windows=900 pre=341 inter=0 invalid=0
+chb03_02.edf: windows=900 pre=358 inter=0 invalid=0
+chb03_03.edf: windows=900 pre=33 inter=0 invalid=0
+chb03_04.edf: windows=900 pre=449 inter=0 invalid=0
+chb03_05.edf: windows=900 pre=0 inter=348 invalid=0
+chb03_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_09.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_11.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_13.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_14.edf; re-run to resume
+chb03_14.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_15.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_16.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_17.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_18.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_19.edf; re-run to resume
+chb03_19.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_20.edf: windows=901 pre=0 inter=901 invalid=0
+chb03_21.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_22.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_23.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_24.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_25.edf; re-run to resume
+chb03_25.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_26.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_27.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_28.edf; re-run to resume
+chb03_28.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_29.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_30.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_31.edf; re-run to resume
+chb03_31.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_32.edf: windows=900 pre=0 inter=900 invalid=0
+chb03_33.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_34.edf; re-run to resume
+chb03_34.edf: windows=900 pre=420 inter=0 invalid=0
+chb03_35.edf: windows=900 pre=450 inter=0 invalid=0
+chb03_36.edf: windows=900 pre=356 inter=0 invalid=0
+chb03_37.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb03_38.edf; re-run to resume
+time budget reached before chb03_38.edf; re-run to resume
+chb03_38.edf: windows=900 pre=0 inter=900 invalid=0
+{
+ "windows_saved": 29756,
+ "preictal": 2407,
+ "interictal": 27349,
+ "edges_per_graph": {
+  "mean": 16.302628041403416,
+  "min": 2,
+  "max": 137,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

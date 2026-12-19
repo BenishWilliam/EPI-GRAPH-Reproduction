@@ -1,0 +1,7 @@
+M_Global: epochs 11 selected 1 time 772s
+S1: epochs 43 sel 36 fallback False time 25s test f1 0.09819593514501028
+S2: epochs 30 sel 7 fallback False time 13s test f1 0.21043478260869566
+S3: epochs 19 sel 5 fallback False time 2s test f1 0.18630007110689736
+S4: epochs 19 sel 3 fallback False time 17s test f1 0.11984126984126985
+ACAS: S1 
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gat_full/fold16_seed1.json

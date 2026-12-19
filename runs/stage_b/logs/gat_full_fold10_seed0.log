@@ -1,0 +1,7 @@
+M_Global: epochs 11 selected 1 time 582s
+S1: epochs 4 sel 4 fallback True time 1s test f1 not computable
+S2: epochs 2 sel 2 fallback True time 1s test f1 not computable
+S3: epochs 2 sel 2 fallback True time 8s test f1 not computable
+S4: epochs 1 sel 1 fallback True time 1s test f1 not computable
+ACAS: S4 ACAS not evaluable; S4 by Algorithm 1 default (R-2)
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gat_full/fold10_seed0.json

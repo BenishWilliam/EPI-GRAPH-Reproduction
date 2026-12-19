@@ -1,0 +1,50 @@
+chb20_01.edf: windows=901 pre=0 inter=901 invalid=0
+chb20_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_11.edf: windows=900 pre=449 inter=25 invalid=0
+chb20_12.edf: windows=900 pre=163 inter=0 invalid=0
+chb20_13.edf: windows=900 pre=285 inter=0 invalid=0
+time budget reached before chb20_14.edf; re-run to resume
+chb20_14.edf: windows=900 pre=234 inter=0 invalid=0
+chb20_15.edf: windows=900 pre=0 inter=0 invalid=0
+chb20_16.edf: windows=867 pre=449 inter=0 invalid=0
+chb20_17.edf: windows=900 pre=0 inter=305 invalid=0
+chb20_21.edf: windows=904 pre=0 inter=904 invalid=0
+chb20_22.edf: windows=185 pre=0 inter=185 invalid=0
+chb20_23.edf: windows=741 pre=0 inter=741 invalid=0
+chb20_25.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_26.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_27.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_28.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_29.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_30.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_31.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_34.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_59.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_60.edf: windows=900 pre=0 inter=900 invalid=0
+chb20_68.edf: windows=541 pre=273 inter=0 invalid=0
+{
+ "windows_saved": 20214,
+ "preictal": 1853,
+ "interictal": 18361,
+ "edges_per_graph": {
+  "mean": 6.465716829919858,
+  "min": 2,
+  "max": 100,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

@@ -1,0 +1,5 @@
+M_Global: epochs 11 selected 1 time 122s
+S2: epochs 18 sel 18 fallback True time 0s test f1 0.13414345458849522
+S4: epochs 9 sel 9 fallback True time 0s test f1 0.14544247052963638
+ACAS: S4 ACAS not evaluable; S4 by Algorithm 1 default (R-2)
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gat_threshold/fold21_seed2.json

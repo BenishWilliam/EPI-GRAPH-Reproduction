@@ -1,0 +1,2014 @@
+[
+ {
+  "case": "chb01",
+  "files_total": 42,
+  "files_status": {
+   "ok": 42
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 42,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 7,
+  "leading_seizures": 7,
+  "usable_seizures": 5,
+  "dropped_low_coverage": 2,
+  "preictal_windows_per_usable_seizure": {
+   "0": 450,
+   "2": 448,
+   "4": 448,
+   "5": 387,
+   "6": 447
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 36496,
+  "windows_saved": 28424,
+  "preictal": 2180,
+  "interictal": 26244,
+  "excluded_by_labelling": 8062,
+  "invalid_removed": 10,
+  "invalid_reasons": {
+   "raw_constant_channel": 10,
+   "filtered_flat": 3,
+   "nonfinite": 0,
+   "raw_constant_only": 7
+  },
+  "edges_per_graph": {
+   "mean": 11.569026175063327,
+   "min": 2,
+   "max": 97,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 898,
+    "interictal": 7980,
+    "seizures": [
+     0,
+     2
+    ]
+   },
+   "validation": {
+    "preictal": 448,
+    "interictal": 1994,
+    "seizures": [
+     4
+    ]
+   },
+   "test": {
+    "preictal": 834,
+    "interictal": 16266,
+    "seizures": [
+     5,
+     6
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "db7dbfc5959c",
+  "flags": []
+ },
+ {
+  "case": "chb02",
+  "files_total": 36,
+  "files_status": {
+   "ok": 36
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 36,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 3,
+  "leading_seizures": 3,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 449,
+   "2": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 31739,
+  "windows_saved": 28520,
+  "preictal": 1347,
+  "interictal": 27173,
+  "excluded_by_labelling": 3218,
+  "invalid_removed": 1,
+  "invalid_reasons": {
+   "raw_constant_channel": 1,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 1
+  },
+  "edges_per_graph": {
+   "mean": 12.02328190743338,
+   "min": 2,
+   "max": 79,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 10285,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 2570,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 449,
+    "interictal": 14309,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 9,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "db7dbfc5959c",
+  "flags": [
+   "single test seizure (B-5 limitation)"
+  ]
+ },
+ {
+  "case": "chb03",
+  "files_total": 38,
+  "files_status": {
+   "ok": 38
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 38,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 7,
+  "leading_seizures": 7,
+  "usable_seizures": 6,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "1": 448,
+   "2": 284,
+   "3": 449,
+   "4": 420,
+   "5": 450,
+   "6": 356
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 34201,
+  "windows_saved": 29756,
+  "preictal": 2407,
+  "interictal": 27349,
+  "excluded_by_labelling": 4445,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 16.302628041403416,
+   "min": 2,
+   "max": 137,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 732,
+    "interictal": 13957,
+    "seizures": [
+     1,
+     2
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 3488,
+    "seizures": [
+     3
+    ]
+   },
+   "test": {
+    "preictal": 1226,
+    "interictal": 9900,
+    "seizures": [
+     4,
+     5,
+     6
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 3,
+  "cache_key": "db7dbfc5959c",
+  "flags": []
+ },
+ {
+  "case": "chb04",
+  "files_total": 42,
+  "files_status": {
+   "ok": 42
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 42,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 4,
+  "leading_seizures": 4,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 449,
+   "2": 344
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 140453,
+  "windows_saved": 136001,
+  "preictal": 1242,
+  "interictal": 134759,
+  "excluded_by_labelling": 4418,
+  "invalid_removed": 34,
+  "invalid_reasons": {
+   "raw_constant_channel": 34,
+   "filtered_flat": 4,
+   "nonfinite": 0,
+   "raw_constant_only": 30
+  },
+  "edges_per_graph": {
+   "mean": 15.351798883831737,
+   "min": 2,
+   "max": 142,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 43230,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 10806,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 344,
+    "interictal": 80714,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 9,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "ed62552990e6",
+  "flags": [
+   "single test seizure (B-5 limitation)"
+  ]
+ },
+ {
+  "case": "chb05",
+  "files_total": 39,
+  "files_status": {
+   "ok": 39
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 39,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 5,
+  "leading_seizures": 5,
+  "usable_seizures": 5,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 448,
+   "1": 447,
+   "2": 449,
+   "3": 385,
+   "4": 450
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 35102,
+  "windows_saved": 29042,
+  "preictal": 2179,
+  "interictal": 26863,
+  "excluded_by_labelling": 6060,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 8.113008745954135,
+   "min": 2,
+   "max": 59,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 895,
+    "interictal": 7622,
+    "seizures": [
+     0,
+     1
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 1905,
+    "seizures": [
+     2
+    ]
+   },
+   "test": {
+    "preictal": 835,
+    "interictal": 17332,
+    "seizures": [
+     3,
+     4
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "db7dbfc5959c",
+  "flags": []
+ },
+ {
+  "case": "chb06",
+  "files_total": 18,
+  "files_status": {
+   "ok": 18
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 18,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 10,
+  "leading_seizures": 10,
+  "usable_seizures": 10,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 356,
+   "1": 449,
+   "2": 449,
+   "3": 447,
+   "4": 449,
+   "5": 450,
+   "6": 449,
+   "7": 447,
+   "8": 449,
+   "9": 448
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 60060,
+  "windows_saved": 48765,
+  "preictal": 4393,
+  "interictal": 44372,
+  "excluded_by_labelling": 11290,
+  "invalid_removed": 5,
+  "invalid_reasons": {
+   "raw_constant_channel": 5,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 5
+  },
+  "edges_per_graph": {
+   "mean": 12.864800574182302,
+   "min": 2,
+   "max": 90,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 5,
+  "split": {
+   "train": {
+    "preictal": 1701,
+    "interictal": 11346,
+    "seizures": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 2835,
+    "seizures": [
+     4
+    ]
+   },
+   "test": {
+    "preictal": 2243,
+    "interictal": 30182,
+    "seizures": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 9,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 5,
+  "cache_key": "ed62552990e6",
+  "flags": []
+ },
+ {
+  "case": "chb07",
+  "files_total": 19,
+  "files_status": {
+   "ok": 19
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 19,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 3,
+  "leading_seizures": 3,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 450,
+   "1": 449,
+   "2": 450
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 60345,
+  "windows_saved": 56963,
+  "preictal": 1349,
+  "interictal": 55614,
+  "excluded_by_labelling": 3370,
+  "invalid_removed": 12,
+  "invalid_reasons": {
+   "raw_constant_channel": 12,
+   "filtered_flat": 3,
+   "nonfinite": 0,
+   "raw_constant_only": 9
+  },
+  "edges_per_graph": {
+   "mean": 18.59482471077717,
+   "min": 2,
+   "max": 148,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 450,
+    "interictal": 36644,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 9160,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 450,
+    "interictal": 9801,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 9,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "ed62552990e6",
+  "flags": [
+   "single test seizure (B-5 limitation)"
+  ]
+ },
+ {
+  "case": "chb08",
+  "files_total": 20,
+  "files_status": {
+   "ok": 20
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 20,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 5,
+  "leading_seizures": 5,
+  "usable_seizures": 5,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 450,
+   "2": 450,
+   "3": 449,
+   "4": 447
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 18005,
+  "windows_saved": 12197,
+  "preictal": 2245,
+  "interictal": 9952,
+  "excluded_by_labelling": 5808,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 9.07657620726408,
+   "min": 2,
+   "max": 47,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 899,
+    "interictal": 1320,
+    "seizures": [
+     0,
+     1
+    ]
+   },
+   "validation": {
+    "preictal": 450,
+    "interictal": 329,
+    "seizures": [
+     2
+    ]
+   },
+   "test": {
+    "preictal": 896,
+    "interictal": 8299,
+    "seizures": [
+     3,
+     4
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "db7dbfc5959c",
+  "flags": []
+ },
+ {
+  "case": "chb09",
+  "files_total": 19,
+  "files_status": {
+   "ok": 19
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 19,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 4,
+  "leading_seizures": 4,
+  "usable_seizures": 4,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 449,
+   "2": 448,
+   "3": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 61079,
+  "windows_saved": 56673,
+  "preictal": 1795,
+  "interictal": 54878,
+  "excluded_by_labelling": 4391,
+  "invalid_removed": 15,
+  "invalid_reasons": {
+   "raw_constant_channel": 15,
+   "filtered_flat": 8,
+   "nonfinite": 0,
+   "raw_constant_only": 7
+  },
+  "edges_per_graph": {
+   "mean": 8.228821484657598,
+   "min": 2,
+   "max": 150,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 17306,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 4326,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 897,
+    "interictal": 33242,
+    "seizures": [
+     2,
+     3
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "ed62552990e6",
+  "flags": []
+ },
+ {
+  "case": "chb10",
+  "files_total": 25,
+  "files_status": {
+   "ok": 25
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 25,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 7,
+  "leading_seizures": 7,
+  "usable_seizures": 7,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 450,
+   "2": 449,
+   "3": 449,
+   "4": 449,
+   "5": 449,
+   "6": 443
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 45020,
+  "windows_saved": 36826,
+  "preictal": 3138,
+  "interictal": 33688,
+  "excluded_by_labelling": 8194,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 8.309563895074133,
+   "min": 2,
+   "max": 57,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 4,
+  "split": {
+   "train": {
+    "preictal": 1348,
+    "interictal": 26166,
+    "seizures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 6541,
+    "seizures": [
+     3
+    ]
+   },
+   "test": {
+    "preictal": 1341,
+    "interictal": 977,
+    "seizures": [
+     4,
+     5,
+     6
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 3,
+  "cache_key": "29f5995d16ed",
+  "flags": []
+ },
+ {
+  "case": "chb11",
+  "files_total": 35,
+  "files_status": {
+   "ok": 35
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 35,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 3,
+  "leading_seizures": 3,
+  "usable_seizures": 2,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "1": 449,
+   "2": 288
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 31313,
+  "windows_saved": 29536,
+  "preictal": 737,
+  "interictal": 28799,
+  "excluded_by_labelling": 1777,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 8.349810400866739,
+   "min": 2,
+   "max": 126,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 1,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 28799,
+    "seizures": [
+     1
+    ]
+   },
+   "validation": {
+    "preictal": 0,
+    "interictal": 0,
+    "seizures": []
+   },
+   "test": {
+    "preictal": 288,
+    "interictal": 0,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 0,
+    "seizures": []
+   }
+  },
+  "split_limitation": "only one adaptation seizure: no pre-ictal validation possible",
+  "test_seizures": 1,
+  "cache_key": "29f5995d16ed",
+  "flags": [
+   "only 2 usable seizures (B-5: fallback, lower reliability)",
+   "single test seizure (B-5 limitation)",
+   "validation: only one adaptation seizure: no pre-ictal validation possible"
+  ]
+ },
+ {
+  "case": "chb12",
+  "files_total": 24,
+  "files_status": {
+   "ok": 21,
+   "skipped: missing channels": 3
+  },
+  "files_skipped": [
+   {
+    "file": "chb12_27.edf",
+    "status": "skipped: missing channels ['FP1-F7', 'F7-T7', 'T7-P7', 'P7-O1', 'FP1-F3', 'F3-C3', 'C3-P3', 'P3-O1', 'FP2-F4', 'F4-C4', 'C4-P4', 'P4-O2', 'FP2-F8', 'F8-T8', 'T8-P8', 'P8-O2', 'FZ-CZ', 'CZ-PZ', 'P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 6
+   },
+   {
+    "file": "chb12_28.edf",
+    "status": "skipped: missing channels ['FP1-F7', 'F7-T7', 'T7-P7', 'P7-O1', 'FP1-F3', 'F3-C3', 'C3-P3', 'P3-O1', 'FP2-F4', 'F4-C4', 'C4-P4', 'P4-O2', 'FP2-F8', 'F8-T8', 'T8-P8', 'P8-O2', 'FZ-CZ', 'CZ-PZ', 'P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 1
+   },
+   {
+    "file": "chb12_29.edf",
+    "status": "skipped: missing channels ['FP1-F7', 'F7-T7', 'T7-P7', 'P7-O1', 'FP1-F3', 'F3-C3', 'C3-P3', 'P3-O1', 'FP2-F4', 'F4-C4', 'C4-P4', 'P4-O2', 'FP2-F8', 'F8-T8', 'T8-P8', 'P8-O2', 'FZ-CZ', 'CZ-PZ', 'P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 6
+   }
+  ],
+  "sha256": {
+   "ok": 24,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 40,
+  "leading_seizures": 11,
+  "usable_seizures": 10,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "0": 341,
+   "2": 280,
+   "6": 440,
+   "10": 434,
+   "11": 324,
+   "21": 0,
+   "27": 449,
+   "29": 448,
+   "30": 442,
+   "35": 447
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [
+   21
+  ],
+  "usable_seizures_with_no_windows_saved": [
+   21
+  ],
+  "windows_total": 18617,
+  "windows_saved": 8693,
+  "preictal": 3605,
+  "interictal": 5088,
+  "excluded_by_labelling": 9923,
+  "invalid_removed": 1,
+  "invalid_reasons": {
+   "raw_constant_channel": 1,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 1
+  },
+  "edges_per_graph": {
+   "mean": 6.454618658690901,
+   "min": 2,
+   "max": 111,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 5,
+  "split": {
+   "train": {
+    "preictal": 1495,
+    "interictal": 2184,
+    "seizures": [
+     0,
+     2,
+     6,
+     10
+    ]
+   },
+   "validation": {
+    "preictal": 324,
+    "interictal": 545,
+    "seizures": [
+     11
+    ]
+   },
+   "test": {
+    "preictal": 1786,
+    "interictal": 2355,
+    "seizures": [
+     27,
+     29,
+     30,
+     35
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 4,
+  "cache_key": "db7dbfc5959c",
+  "flags": [
+   "usable seizure(s) [21] have no saved pre-ictal windows",
+   "3 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb13",
+  "files_total": 33,
+  "files_status": {
+   "ok": 11,
+   "skipped: missing channels": 22
+  },
+  "files_skipped": [
+   {
+    "file": "chb13_04.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_05.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_06.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_07.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_08.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_09.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_10.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_11.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_12.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_13.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_14.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_15.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_16.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_18.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_24.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_30.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_36.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_37.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_38.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_39.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   },
+   {
+    "file": "chb13_40.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 2
+   },
+   {
+    "file": "chb13_47.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   }
+  ],
+  "sha256": {
+   "ok": 33,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 12,
+  "leading_seizures": 8,
+  "usable_seizures": 4,
+  "dropped_low_coverage": 4,
+  "preictal_windows_per_usable_seizure": {
+   "0": 444,
+   "2": 0,
+   "6": 449,
+   "7": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [
+   2
+  ],
+  "usable_seizures_with_no_windows_saved": [
+   2
+  ],
+  "windows_total": 9900,
+  "windows_saved": 4080,
+  "preictal": 1342,
+  "interictal": 2738,
+  "excluded_by_labelling": 5820,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 7.392892156862745,
+   "min": 2,
+   "max": 52,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 444,
+    "interictal": 1958,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 0,
+    "interictal": 488,
+    "seizures": []
+   },
+   "test": {
+    "preictal": 898,
+    "interictal": 288,
+    "seizures": [
+     6,
+     7
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": "validation lacks one class",
+  "test_seizures": 2,
+  "cache_key": "29f5995d16ed",
+  "flags": [
+   "validation: validation lacks one class",
+   "usable seizure(s) [2] have no saved pre-ictal windows",
+   "22 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb14",
+  "files_total": 26,
+  "files_status": {
+   "ok": 26
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 26,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 8,
+  "leading_seizures": 6,
+  "usable_seizures": 5,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "0": 447,
+   "3": 402,
+   "4": 384,
+   "5": 449,
+   "7": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 23400,
+  "windows_saved": 17338,
+  "preictal": 2131,
+  "interictal": 15207,
+  "excluded_by_labelling": 6062,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 21.04083515976468,
+   "min": 2,
+   "max": 111,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 849,
+    "interictal": 2818,
+    "seizures": [
+     0,
+     3
+    ]
+   },
+   "validation": {
+    "preictal": 384,
+    "interictal": 703,
+    "seizures": [
+     4
+    ]
+   },
+   "test": {
+    "preictal": 898,
+    "interictal": 11678,
+    "seizures": [
+     5,
+     7
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 8,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "db7dbfc5959c",
+  "flags": []
+ },
+ {
+  "case": "chb15",
+  "files_total": 40,
+  "files_status": {
+   "skipped: missing channels": 1,
+   "ok": 39
+  },
+  "files_skipped": [
+   {
+    "file": "chb15_01.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   }
+  ],
+  "sha256": {
+   "ok": 40,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 20,
+  "leading_seizures": 14,
+  "usable_seizures": 9,
+  "dropped_low_coverage": 5,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 447,
+   "2": 447,
+   "3": 448,
+   "4": 447,
+   "7": 447,
+   "11": 449,
+   "13": 447,
+   "19": 447
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 35108,
+  "windows_saved": 19405,
+  "preictal": 4028,
+  "interictal": 15377,
+  "excluded_by_labelling": 15703,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 12.101314094305591,
+   "min": 2,
+   "max": 105,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 5,
+  "split": {
+   "train": {
+    "preictal": 1791,
+    "interictal": 6210,
+    "seizures": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "validation": {
+    "preictal": 447,
+    "interictal": 1551,
+    "seizures": [
+     4
+    ]
+   },
+   "test": {
+    "preictal": 1790,
+    "interictal": 7612,
+    "seizures": [
+     7,
+     11,
+     13,
+     19
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 4,
+  "cache_key": "29f5995d16ed",
+  "flags": [
+   "1 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb16",
+  "files_total": 19,
+  "files_status": {
+   "ok": 17,
+   "skipped: missing channels": 2
+  },
+  "files_skipped": [
+   {
+    "file": "chb16_18.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 2
+   },
+   {
+    "file": "chb16_19.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   }
+  ],
+  "sha256": {
+   "ok": 19,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 10,
+  "leading_seizures": 5,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 2,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "2": 447,
+   "3": 447
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 15300,
+  "windows_saved": 10201,
+  "preictal": 1343,
+  "interictal": 8858,
+  "excluded_by_labelling": 5099,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 13.768356043525145,
+   "min": 2,
+   "max": 102,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 7084,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 447,
+    "interictal": 1770,
+    "seizures": [
+     2
+    ]
+   },
+   "test": {
+    "preictal": 447,
+    "interictal": 0,
+    "seizures": [
+     3
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "db7dbfc5959c",
+  "flags": [
+   "single test seizure (B-5 limitation)",
+   "2 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb17",
+  "files_total": 21,
+  "files_status": {
+   "ok": 20,
+   "skipped: missing channels": 1
+  },
+  "files_skipped": [
+   {
+    "file": "chb17c_13.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   }
+  ],
+  "sha256": {
+   "ok": 21,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 3,
+  "leading_seizures": 3,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 449,
+   "2": 450
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 18006,
+  "windows_saved": 15329,
+  "preictal": 1348,
+  "interictal": 13981,
+  "excluded_by_labelling": 2142,
+  "invalid_removed": 535,
+  "invalid_reasons": {
+   "raw_constant_channel": 535,
+   "filtered_flat": 533,
+   "nonfinite": 0,
+   "raw_constant_only": 2
+  },
+  "edges_per_graph": {
+   "mean": 18.008415421749625,
+   "min": 2,
+   "max": 184,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 2241,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 559,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 450,
+    "interictal": 11173,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 8,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "db7dbfc5959c",
+  "flags": [
+   "single test seizure (B-5 limitation)",
+   "1 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb18",
+  "files_total": 36,
+  "files_status": {
+   "skipped: missing channels": 1,
+   "ok": 35
+  },
+  "files_skipped": [
+   {
+    "file": "chb18_01.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   }
+  ],
+  "sha256": {
+   "ok": 36,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 6,
+  "leading_seizures": 4,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "2": 446,
+   "3": 402
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 31168,
+  "windows_saved": 27368,
+  "preictal": 1297,
+  "interictal": 26071,
+  "excluded_by_labelling": 3800,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 24.440697164571763,
+   "min": 2,
+   "max": 130,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 19414,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 446,
+    "interictal": 4853,
+    "seizures": [
+     2
+    ]
+   },
+   "test": {
+    "preictal": 402,
+    "interictal": 1800,
+    "seizures": [
+     3
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "29f5995d16ed",
+  "flags": [
+   "single test seizure (B-5 limitation)",
+   "1 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb19",
+  "files_total": 30,
+  "files_status": {
+   "skipped: missing channels": 1,
+   "ok": 29
+  },
+  "files_skipped": [
+   {
+    "file": "chb19_01.edf",
+    "status": "skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']",
+    "seizures_in_file": 0
+   }
+  ],
+  "sha256": {
+   "ok": 30,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 3,
+  "leading_seizures": 3,
+  "usable_seizures": 2,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "1": 450,
+   "2": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 26036,
+  "windows_saved": 24298,
+  "preictal": 899,
+  "interictal": 23399,
+  "excluded_by_labelling": 1737,
+  "invalid_removed": 1,
+  "invalid_reasons": {
+   "raw_constant_channel": 1,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 1
+  },
+  "edges_per_graph": {
+   "mean": 22.868054983949296,
+   "min": 2,
+   "max": 140,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 1,
+  "split": {
+   "train": {
+    "preictal": 450,
+    "interictal": 23399,
+    "seizures": [
+     1
+    ]
+   },
+   "validation": {
+    "preictal": 0,
+    "interictal": 0,
+    "seizures": []
+   },
+   "test": {
+    "preictal": 449,
+    "interictal": 0,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 0,
+    "seizures": []
+   }
+  },
+  "split_limitation": "only one adaptation seizure: no pre-ictal validation possible",
+  "test_seizures": 1,
+  "cache_key": "29f5995d16ed",
+  "flags": [
+   "only 2 usable seizures (B-5: fallback, lower reliability)",
+   "single test seizure (B-5 limitation)",
+   "validation: only one adaptation seizure: no pre-ictal validation possible",
+   "1 file(s) skipped"
+  ]
+ },
+ {
+  "case": "chb20",
+  "files_total": 29,
+  "files_status": {
+   "ok": 29
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 29,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 8,
+  "leading_seizures": 6,
+  "usable_seizures": 5,
+  "dropped_low_coverage": 1,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 448,
+   "3": 234,
+   "6": 449,
+   "7": 273
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 24839,
+  "windows_saved": 20214,
+  "preictal": 1853,
+  "interictal": 18361,
+  "excluded_by_labelling": 4625,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 6.465716829919858,
+   "min": 2,
+   "max": 100,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 897,
+    "interictal": 5778,
+    "seizures": [
+     0,
+     1
+    ]
+   },
+   "validation": {
+    "preictal": 234,
+    "interictal": 1444,
+    "seizures": [
+     3
+    ]
+   },
+   "test": {
+    "preictal": 722,
+    "interictal": 11135,
+    "seizures": [
+     6,
+     7
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "29f5995d16ed",
+  "flags": []
+ },
+ {
+  "case": "chb21",
+  "files_total": 33,
+  "files_status": {
+   "ok": 33
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 33,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 4,
+  "leading_seizures": 4,
+  "usable_seizures": 4,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 448,
+   "1": 449,
+   "2": 425,
+   "3": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 29546,
+  "windows_saved": 27293,
+  "preictal": 1771,
+  "interictal": 25522,
+  "excluded_by_labelling": 2253,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 16.079837320924778,
+   "min": 2,
+   "max": 95,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 448,
+    "interictal": 12495,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 3123,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 874,
+    "interictal": 9900,
+    "seizures": [
+     2,
+     3
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "29f5995d16ed",
+  "flags": []
+ },
+ {
+  "case": "chb22",
+  "files_total": 31,
+  "files_status": {
+   "ok": 31
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 31,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 3,
+  "leading_seizures": 3,
+  "usable_seizures": 3,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 449,
+   "2": 240
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 27902,
+  "windows_saved": 24508,
+  "preictal": 1138,
+  "interictal": 23370,
+  "excluded_by_labelling": 3390,
+  "invalid_removed": 4,
+  "invalid_reasons": {
+   "raw_constant_channel": 4,
+   "filtered_flat": 2,
+   "nonfinite": 0,
+   "raw_constant_only": 2
+  },
+  "edges_per_graph": {
+   "mean": 12.175738534356128,
+   "min": 2,
+   "max": 63,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 2,
+  "split": {
+   "train": {
+    "preictal": 449,
+    "interictal": 16534,
+    "seizures": [
+     0
+    ]
+   },
+   "validation": {
+    "preictal": 449,
+    "interictal": 4132,
+    "seizures": [
+     1
+    ]
+   },
+   "test": {
+    "preictal": 240,
+    "interictal": 2700,
+    "seizures": [
+     2
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 1,
+  "cache_key": "29f5995d16ed",
+  "flags": [
+   "single test seizure (B-5 limitation)"
+  ]
+ },
+ {
+  "case": "chb23",
+  "files_total": 9,
+  "files_status": {
+   "ok": 9
+  },
+  "files_skipped": [],
+  "sha256": {
+   "ok": 9,
+   "mismatch": [],
+   "not_listed": 0
+  },
+  "seizures_in_summary": 7,
+  "leading_seizures": 5,
+  "usable_seizures": 5,
+  "dropped_low_coverage": 0,
+  "preictal_windows_per_usable_seizure": {
+   "0": 449,
+   "1": 417,
+   "2": 450,
+   "3": 449,
+   "4": 449
+  },
+  "usable_seizures_with_lt50pct_windows_saved": [],
+  "usable_seizures_with_no_windows_saved": [],
+  "windows_total": 23900,
+  "windows_saved": 17941,
+  "preictal": 2214,
+  "interictal": 15727,
+  "excluded_by_labelling": 5959,
+  "invalid_removed": 0,
+  "invalid_reasons": {
+   "raw_constant_channel": 0,
+   "filtered_flat": 0,
+   "nonfinite": 0,
+   "raw_constant_only": 0
+  },
+  "edges_per_graph": {
+   "mean": 10.415863106850232,
+   "min": 2,
+   "max": 80,
+   "graphs_without_edges": 0
+  },
+  "n_adapt_seizures": 3,
+  "split": {
+   "train": {
+    "preictal": 866,
+    "interictal": 70,
+    "seizures": [
+     0,
+     1
+    ]
+   },
+   "validation": {
+    "preictal": 450,
+    "interictal": 16,
+    "seizures": [
+     2
+    ]
+   },
+   "test": {
+    "preictal": 898,
+    "interictal": 15637,
+    "seizures": [
+     3,
+     4
+    ]
+   },
+   "unused_guard": {
+    "preictal": 0,
+    "interictal": 4,
+    "seizures": []
+   }
+  },
+  "split_limitation": null,
+  "test_seizures": 2,
+  "cache_key": "ed62552990e6",
+  "flags": []
+ }
+]

@@ -1,0 +1,7 @@
+M_Global: epochs 15 selected 5 time 985s
+S1: epochs 26 sel 26 fallback True time 15s test f1 0.7147901137701059
+S2: epochs 18 sel 18 fallback True time 12s test f1 0.6183274021352313
+S3: epochs 19 sel 19 fallback True time 11s test f1 0.7484520123839009
+S4: epochs 16 sel 16 fallback True time 21s test f1 0.7391304347826086
+ACAS: S4 below threshold: no strategy reached 0.88 on validation
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gat_full/fold09_seed2.json

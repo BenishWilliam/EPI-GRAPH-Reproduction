@@ -1,0 +1,53 @@
+chb22_01.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_09.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_11.edf: windows=902 pre=0 inter=902 invalid=4
+chb22_15.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_16.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb22_17.edf; re-run to resume
+chb22_17.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_18.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_19.edf: windows=900 pre=0 inter=843 invalid=0
+chb22_20.edf: windows=900 pre=449 inter=0 invalid=0
+chb22_21.edf: windows=900 pre=0 inter=45 invalid=0
+chb22_22.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_23.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_24.edf: windows=900 pre=0 inter=786 invalid=0
+chb22_25.edf: windows=900 pre=449 inter=0 invalid=0
+chb22_26.edf: windows=900 pre=0 inter=98 invalid=0
+chb22_27.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb22_28.edf; re-run to resume
+chb22_28.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_29.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_30.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_38.edf: windows=900 pre=240 inter=0 invalid=0
+chb22_51.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_54.edf: windows=900 pre=0 inter=900 invalid=0
+chb22_77.edf: windows=900 pre=0 inter=900 invalid=0
+{
+ "windows_saved": 24508,
+ "preictal": 1138,
+ "interictal": 23370,
+ "edges_per_graph": {
+  "mean": 12.175738534356128,
+  "min": 2,
+  "max": 63,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 4,
+ "invalid_reasons": {
+  "raw_constant_channel": 4,
+  "filtered_flat": 2,
+  "nonfinite": 0,
+  "raw_constant_only": 2
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

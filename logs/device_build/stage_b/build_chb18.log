@@ -1,0 +1,114 @@
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb18_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_08.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb18_09.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb18_09.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_11.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_13.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_14.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_15.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb18_16.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb18_16.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_17.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_18.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb18_19.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb18_19.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_20.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_21.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_22.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb18_23.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb18_01.edf: skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']
+chb18_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_09.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb18_10.edf; re-run to resume
+chb18_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_11.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_13.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_14.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_15.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_16.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_17.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_18.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_19.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_20.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb18_21.edf; re-run to resume
+chb18_21.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_22.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_23.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_24.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_25.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_26.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_27.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_28.edf: windows=900 pre=0 inter=871 invalid=0
+chb18_29.edf: windows=900 pre=449 inter=0 invalid=0
+chb18_30.edf: windows=900 pre=0 inter=0 invalid=0
+chb18_31.edf: windows=568 pre=446 inter=0 invalid=0
+time budget reached before chb18_32.edf; re-run to resume
+chb18_32.edf: windows=900 pre=402 inter=0 invalid=0
+chb18_33.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_34.edf: windows=900 pre=0 inter=900 invalid=0
+chb18_35.edf: windows=900 pre=0 inter=0 invalid=0
+chb18_36.edf: windows=900 pre=0 inter=0 invalid=0
+{
+ "windows_saved": 27368,
+ "preictal": 1297,
+ "interictal": 26071,
+ "edges_per_graph": {
+  "mean": 24.440697164571763,
+  "min": 2,
+  "max": 130,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

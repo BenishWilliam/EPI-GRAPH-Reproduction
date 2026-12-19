@@ -1,0 +1,51 @@
+chb10_01.edf: windows=1805 pre=0 inter=1805 invalid=0
+chb10_02.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_03.edf: windows=1800 pre=0 inter=1800 invalid=0
+Killed
+chb10_01.edf: windows=1805 pre=0 inter=1805 invalid=0
+chb10_02.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_03.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_04.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_05.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_06.edf: windows=1800 pre=0 inter=1800 invalid=0
+time budget reached before chb10_07.edf; re-run to resume
+chb10_07.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_08.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_12.edf: windows=1800 pre=449 inter=678 invalid=0
+chb10_13.edf: windows=1800 pre=0 inter=1115 invalid=0
+chb10_14.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_15.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_16.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_17.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_18.edf: windows=1800 pre=0 inter=1800 invalid=0
+time budget reached before chb10_19.edf; re-run to resume
+chb10_19.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_20.edf: windows=1803 pre=450 inter=822 invalid=0
+chb10_21.edf: windows=1800 pre=0 inter=999 invalid=0
+chb10_22.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_27.edf: windows=1804 pre=449 inter=292 invalid=0
+chb10_28.edf: windows=1800 pre=0 inter=1800 invalid=0
+chb10_30.edf: windows=1803 pre=449 inter=133 invalid=0
+chb10_31.edf: windows=1805 pre=449 inter=50 invalid=0
+chb10_38.edf: windows=1800 pre=622 inter=254 invalid=0
+chb10_89.edf: windows=1800 pre=270 inter=540 invalid=0
+{
+ "windows_saved": 36826,
+ "preictal": 3138,
+ "interictal": 33688,
+ "edges_per_graph": {
+  "mean": 8.309563895074133,
+  "min": 2,
+  "max": 57,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

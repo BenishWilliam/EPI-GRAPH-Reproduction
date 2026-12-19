@@ -1,0 +1,87 @@
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb15_01.edf: skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']
+chb15_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_05.edf: windows=900 pre=449 inter=69 invalid=0
+chb15_06.edf: windows=900 pre=0 inter=0 invalid=0
+chb15_07.edf: windows=900 pre=0 inter=802 invalid=0
+chb15_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_09.edf: windows=900 pre=252 inter=272 invalid=0
+chb15_10.edf: windows=900 pre=195 inter=0 invalid=0
+time budget reached before chb15_11.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb15_11.edf: windows=900 pre=0 inter=623 invalid=0
+chb15_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_13.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_14.edf: windows=900 pre=125 inter=399 invalid=0
+chb15_15.edf: windows=900 pre=322 inter=0 invalid=0
+chb15_16.edf: windows=900 pre=42 inter=47 invalid=0
+chb15_17.edf: windows=900 pre=406 inter=0 invalid=0
+chb15_19.edf: windows=900 pre=371 inter=153 invalid=0
+chb15_20.edf: windows=900 pre=76 inter=0 invalid=0
+chb15_22.edf: windows=900 pre=0 inter=0 invalid=0
+chb15_26.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_28.edf: windows=900 pre=0 inter=0 invalid=0
+chb15_29.edf: windows=900 pre=0 inter=635 invalid=0
+chb15_30.edf: windows=900 pre=85 inter=439 invalid=0
+time budget reached before chb15_31.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb15_31.edf: windows=900 pre=362 inter=0 invalid=0
+chb15_32.edf: windows=900 pre=0 inter=434 invalid=0
+chb15_33.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_35.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_37.edf: windows=900 pre=0 inter=900 invalid=0
+chb15_40.edf: windows=900 pre=0 inter=0 invalid=0
+chb15_45.edf: windows=900 pre=0 inter=832 invalid=0
+chb15_46.edf: windows=900 pre=449 inter=0 invalid=0
+chb15_49.edf: windows=906 pre=0 inter=0 invalid=0
+chb15_50.edf: windows=900 pre=0 inter=600 invalid=0
+chb15_51.edf: windows=900 pre=328 inter=196 invalid=0
+chb15_52.edf: windows=902 pre=119 inter=0 invalid=0
+time budget reached before chb15_54.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb15_54.edf: windows=900 pre=0 inter=0 invalid=0
+chb15_61.edf: windows=900 pre=335 inter=189 invalid=0
+chb15_62.edf: windows=900 pre=112 inter=0 invalid=0
+chb15_63.edf: windows=900 pre=0 inter=687 invalid=0
+{
+ "windows_saved": 19405,
+ "preictal": 4028,
+ "interictal": 15377,
+ "edges_per_graph": {
+  "mean": 12.101314094305591,
+  "min": 2,
+  "max": 105,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

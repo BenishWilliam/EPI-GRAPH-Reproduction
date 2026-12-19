@@ -1,0 +1,30 @@
+chb23_06.edf: windows=1871 pre=449 inter=90 invalid=0
+chb23_07.edf: windows=640 pre=411 inter=0 invalid=0
+chb23_08.edf: windows=2585 pre=456 inter=149 invalid=0
+chb23_09.edf: windows=3606 pre=898 inter=290 invalid=0
+chb23_10.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb23_16.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb23_17.edf: windows=3146 pre=0 inter=3146 invalid=0
+chb23_19.edf: windows=3600 pre=0 inter=3600 invalid=0
+time budget reached before chb23_20.edf; re-run to resume
+chb23_20.edf: windows=1252 pre=0 inter=1252 invalid=0
+{
+ "windows_saved": 17941,
+ "preictal": 2214,
+ "interictal": 15727,
+ "edges_per_graph": {
+  "mean": 10.415863106850232,
+  "min": 2,
+  "max": 80,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

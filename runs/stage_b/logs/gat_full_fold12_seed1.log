@@ -1,0 +1,7 @@
+M_Global: epochs 12 selected 2 time 688s
+S1: epochs 19 sel 9 fallback False time 8s test f1 not computable
+S2: epochs 12 sel 3 fallback False time 4s test f1 not computable
+S3: epochs 58 sel 48 fallback False time 5s test f1 not computable
+S4: epochs 21 sel 15 fallback False time 14s test f1 not computable
+ACAS: S4 below threshold: no strategy reached 0.88 on validation
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gat_full/fold12_seed1.json

@@ -1,0 +1,20 @@
+{
+  "_comment": "Stage A preprocessing configuration. Each value is labelled with its source as in docs/METHODOLOGY_SPECIFICATION.md v0.3.",
+  "sfreq_hz":            {"value": 256,  "source": "PAPER Table 2"},
+  "bandpass_hz":         {"value": [0.5, 40.0], "source": "PAPER p.591 / OWNER"},
+  "filter":              {"value": "zero-phase FIR, MNE default firwin/hamming design, per whole file", "source": "ASSUMPTION-ACCEPTED"},
+  "window_s":            {"value": 4.0, "source": "OWNER O-2 (value from THESIS)"},
+  "step_s":              {"value": 4.0, "source": "OWNER O-2"},
+  "sop_min":             {"value": 30, "source": "ASSUMPTION-ACCEPTED"},
+  "sph_min":             {"value": 5,  "source": "ASSUMPTION-ACCEPTED"},
+  "lead_gap_min":        {"value": 30, "source": "ASSUMPTION-ACCEPTED"},
+  "postictal_exclusion_min": {"value": 30, "source": "OWNER D-1 2026-12-15"},
+  "interictal_buffer_h": {"value": 1,  "source": "ASSUMPTION-ACCEPTED"},
+  "min_preictal_coverage": {"value": 0.5, "source": "ASSUMPTION-ACCEPTED"},
+  "welch":               {"value": {"window": "hann", "nperseg": 512, "noverlap": 256}, "source": "ASSUMPTION-ACCEPTED"},
+  "sub_bands":           {"value": "equal thirds of delta/theta/alpha/beta", "source": "PAPER bands / OWNER O-3 edges"},
+  "log10_band_power":    {"value": true, "source": "ASSUMPTION-ACCEPTED"},
+  "fc_threshold":        {"value": 0.70, "source": "PAPER Eq. 2"},
+  "n_nodes":             {"value": 23, "source": "PAPER / OWNER O-1"},
+  "flat_channel_std_uv": {"value": 1e-3, "source": "implementation check threshold (validity check, not a method parameter)"}
+}

@@ -1,0 +1,141 @@
+2026-12-16T04:39:54Z start gat threshold fold 0 seed 0
+2026-12-16T04:42:19Z end rc=0 fold 0 seed 0
+2026-12-16T04:42:19Z start gat threshold fold 1 seed 0
+2026-12-16T04:44:52Z end rc=0 fold 1 seed 0
+2026-12-16T04:44:52Z start gat threshold fold 2 seed 0
+2026-12-16T04:51:12Z end rc=0 fold 2 seed 0
+2026-12-16T04:51:12Z start gat threshold fold 3 seed 0
+2026-12-16T04:51:55Z STOPPED by Claude after fold 3 seed 0 started: M_Global no-eligible-epoch case needs owner decision
+2026-12-16T05:27:51Z start gat threshold fold 0 seed 0
+2026-12-16T05:30:03Z end rc=0 fold 0 seed 0
+2026-12-16T05:30:03Z start gat threshold fold 1 seed 0
+2026-12-16T05:32:06Z end rc=0 fold 1 seed 0
+2026-12-16T05:32:07Z start gat threshold fold 2 seed 0
+2026-12-16T05:37:38Z end rc=0 fold 2 seed 0
+2026-12-16T05:37:39Z start gat threshold fold 3 seed 0
+2026-12-16T05:40:41Z end rc=0 fold 3 seed 0
+2026-12-16T05:40:41Z start gat threshold fold 4 seed 0
+2026-12-16T05:44:19Z end rc=0 fold 4 seed 0
+2026-12-16T05:44:19Z start gat threshold fold 5 seed 0
+2026-12-16T05:47:12Z end rc=0 fold 5 seed 0
+2026-12-16T05:47:12Z start gat threshold fold 6 seed 0
+2026-12-16T05:49:31Z end rc=0 fold 6 seed 0
+2026-12-16T05:49:32Z start gat threshold fold 7 seed 0
+2026-12-16T05:51:50Z end rc=0 fold 7 seed 0
+2026-12-16T05:51:50Z start gat threshold fold 8 seed 0
+2026-12-16T05:54:02Z end rc=0 fold 8 seed 0
+2026-12-16T05:54:02Z start gat threshold fold 9 seed 0
+2026-12-16T05:56:31Z end rc=0 fold 9 seed 0
+2026-12-16T05:56:31Z start gat threshold fold 10 seed 0
+2026-12-16T05:58:48Z end rc=0 fold 10 seed 0
+2026-12-16T05:58:48Z start gat threshold fold 11 seed 0
+2026-12-16T06:01:29Z end rc=0 fold 11 seed 0
+2026-12-16T06:01:29Z start gat threshold fold 12 seed 0
+2026-12-16T06:03:37Z end rc=0 fold 12 seed 0
+2026-12-16T06:03:38Z start gat threshold fold 13 seed 0
+2026-12-16T06:05:48Z end rc=0 fold 13 seed 0
+2026-12-16T06:05:48Z start gat threshold fold 14 seed 0
+2026-12-16T06:08:42Z end rc=0 fold 14 seed 0
+2026-12-16T06:08:42Z start gat threshold fold 15 seed 0
+2026-12-16T06:11:01Z end rc=0 fold 15 seed 0
+2026-12-16T06:11:01Z start gat threshold fold 16 seed 0
+2026-12-16T06:13:15Z end rc=0 fold 16 seed 0
+2026-12-16T06:13:15Z start gat threshold fold 17 seed 0
+2026-12-16T06:16:13Z end rc=0 fold 17 seed 0
+2026-12-16T06:16:13Z start gat threshold fold 18 seed 0
+2026-12-16T06:18:28Z end rc=0 fold 18 seed 0
+2026-12-16T06:18:28Z start gat threshold fold 19 seed 0
+2026-12-16T06:21:05Z end rc=0 fold 19 seed 0
+2026-12-16T06:21:05Z start gat threshold fold 20 seed 0
+2026-12-16T06:23:04Z end rc=0 fold 20 seed 0
+2026-12-16T06:23:04Z start gat threshold fold 21 seed 0
+2026-12-16T06:26:21Z end rc=0 fold 21 seed 0
+2026-12-16T06:26:21Z start gat threshold fold 0 seed 1
+2026-12-16T06:28:37Z end rc=0 fold 0 seed 1
+2026-12-16T06:28:37Z start gat threshold fold 1 seed 1
+2026-12-16T06:30:32Z end rc=0 fold 1 seed 1
+2026-12-16T06:30:32Z start gat threshold fold 2 seed 1
+2026-12-16T06:36:42Z end rc=0 fold 2 seed 1
+2026-12-16T06:36:42Z start gat threshold fold 3 seed 1
+2026-12-16T06:41:31Z end rc=0 fold 3 seed 1
+2026-12-16T06:41:31Z start gat threshold fold 4 seed 1
+2026-12-16T06:45:33Z end rc=0 fold 4 seed 1
+2026-12-16T06:45:33Z start gat threshold fold 5 seed 1
+2026-12-16T06:48:30Z end rc=0 fold 5 seed 1
+2026-12-16T06:48:30Z start gat threshold fold 6 seed 1
+2026-12-16T06:50:53Z end rc=0 fold 6 seed 1
+2026-12-16T06:50:53Z start gat threshold fold 7 seed 1
+2026-12-16T06:53:06Z end rc=0 fold 7 seed 1
+2026-12-16T06:53:06Z start gat threshold fold 8 seed 1
+2026-12-16T06:55:51Z end rc=0 fold 8 seed 1
+2026-12-16T06:55:51Z start gat threshold fold 9 seed 1
+2026-12-16T06:58:18Z end rc=0 fold 9 seed 1
+2026-12-16T06:58:18Z start gat threshold fold 10 seed 1
+2026-12-16T07:00:33Z end rc=0 fold 10 seed 1
+2026-12-16T07:00:33Z start gat threshold fold 11 seed 1
+2026-12-16T07:03:12Z end rc=0 fold 11 seed 1
+2026-12-16T07:03:12Z start gat threshold fold 12 seed 1
+2026-12-16T07:05:19Z end rc=0 fold 12 seed 1
+2026-12-16T07:05:19Z start gat threshold fold 13 seed 1
+2026-12-16T07:07:37Z end rc=0 fold 13 seed 1
+2026-12-16T07:07:37Z start gat threshold fold 14 seed 1
+2026-12-16T07:10:29Z end rc=0 fold 14 seed 1
+2026-12-16T07:10:29Z start gat threshold fold 15 seed 1
+2026-12-16T07:12:52Z end rc=0 fold 15 seed 1
+2026-12-16T07:12:52Z start gat threshold fold 16 seed 1
+2026-12-16T07:14:57Z end rc=0 fold 16 seed 1
+2026-12-16T07:14:57Z start gat threshold fold 17 seed 1
+2026-12-16T07:17:23Z end rc=0 fold 17 seed 1
+2026-12-16T07:17:23Z start gat threshold fold 18 seed 1
+2026-12-16T07:19:41Z end rc=0 fold 18 seed 1
+2026-12-16T07:19:41Z start gat threshold fold 19 seed 1
+2026-12-16T07:22:08Z end rc=0 fold 19 seed 1
+2026-12-16T07:22:08Z start gat threshold fold 20 seed 1
+2026-12-16T07:24:28Z end rc=0 fold 20 seed 1
+2026-12-16T07:24:28Z start gat threshold fold 21 seed 1
+2026-12-16T07:27:25Z end rc=0 fold 21 seed 1
+2026-12-16T07:27:25Z start gat threshold fold 0 seed 2
+2026-12-16T07:29:40Z end rc=0 fold 0 seed 2
+2026-12-16T07:29:40Z start gat threshold fold 1 seed 2
+2026-12-16T07:31:37Z end rc=0 fold 1 seed 2
+2026-12-16T07:31:37Z start gat threshold fold 2 seed 2
+2026-12-16T07:40:21Z end rc=0 fold 2 seed 2
+2026-12-16T07:40:21Z start gat threshold fold 3 seed 2
+2026-12-16T07:43:17Z end rc=0 fold 3 seed 2
+2026-12-16T07:43:18Z start gat threshold fold 4 seed 2
+2026-12-16T07:45:51Z end rc=0 fold 4 seed 2
+2026-12-16T07:45:51Z start gat threshold fold 5 seed 2
+2026-12-16T07:49:08Z end rc=0 fold 5 seed 2
+2026-12-16T07:49:09Z start gat threshold fold 6 seed 2
+2026-12-16T07:51:25Z end rc=0 fold 6 seed 2
+2026-12-16T07:51:25Z start gat threshold fold 7 seed 2
+2026-12-16T07:53:38Z end rc=0 fold 7 seed 2
+2026-12-16T07:53:38Z start gat threshold fold 8 seed 2
+2026-12-16T07:56:02Z end rc=0 fold 8 seed 2
+2026-12-16T07:56:03Z start gat threshold fold 9 seed 2
+2026-12-16T07:58:33Z end rc=0 fold 9 seed 2
+2026-12-16T07:58:33Z start gat threshold fold 10 seed 2
+2026-12-16T08:01:12Z end rc=0 fold 10 seed 2
+2026-12-16T08:01:12Z start gat threshold fold 11 seed 2
+2026-12-16T08:04:14Z end rc=0 fold 11 seed 2
+2026-12-16T08:04:14Z start gat threshold fold 12 seed 2
+2026-12-16T08:06:20Z end rc=0 fold 12 seed 2
+2026-12-16T08:06:20Z start gat threshold fold 13 seed 2
+2026-12-16T08:08:49Z end rc=0 fold 13 seed 2
+2026-12-16T08:08:49Z start gat threshold fold 14 seed 2
+2026-12-16T08:11:22Z end rc=0 fold 14 seed 2
+2026-12-16T08:11:22Z start gat threshold fold 15 seed 2
+2026-12-16T08:13:47Z end rc=0 fold 15 seed 2
+2026-12-16T08:13:47Z start gat threshold fold 16 seed 2
+2026-12-16T08:15:53Z end rc=0 fold 16 seed 2
+2026-12-16T08:15:53Z start gat threshold fold 17 seed 2
+2026-12-16T08:20:22Z end rc=0 fold 17 seed 2
+2026-12-16T08:20:22Z start gat threshold fold 18 seed 2
+2026-12-16T08:22:36Z end rc=0 fold 18 seed 2
+2026-12-16T08:22:36Z start gat threshold fold 19 seed 2
+2026-12-16T08:25:52Z end rc=0 fold 19 seed 2
+2026-12-16T08:25:52Z start gat threshold fold 20 seed 2
+2026-12-16T08:27:51Z end rc=0 fold 20 seed 2
+2026-12-16T08:27:51Z start gat threshold fold 21 seed 2
+2026-12-16T08:30:44Z end rc=0 fold 21 seed 2
+2026-12-16T08:30:44Z ALL DONE

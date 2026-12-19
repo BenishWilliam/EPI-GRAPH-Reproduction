@@ -1,0 +1,41 @@
+chb09_01.edf: windows=2005 pre=0 inter=2005 invalid=0
+chb09_02.edf: windows=3599 pre=0 inter=3599 invalid=0
+chb09_03.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb09_04.edf: windows=3603 pre=0 inter=3603 invalid=0
+chb09_05.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb09_06.edf: windows=3599 pre=449 inter=2157 invalid=0
+chb09_07.edf: windows=3600 pre=0 inter=3072 invalid=0
+chb09_08.edf: windows=3600 pre=899 inter=383 invalid=2
+time budget reached before chb09_09.edf; re-run to resume
+chb09_09.edf: windows=3600 pre=0 inter=3600 invalid=1
+chb09_10.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb09_11.edf: windows=3600 pre=0 inter=3600 invalid=1
+chb09_12.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb09_13.edf: windows=3601 pre=0 inter=3601 invalid=6
+chb09_14.edf: windows=3602 pre=0 inter=3602 invalid=5
+chb09_15.edf: windows=3605 pre=0 inter=3605 invalid=0
+chb09_16.edf: windows=3397 pre=0 inter=3397 invalid=0
+time budget reached before chb09_17.edf; re-run to resume
+chb09_17.edf: windows=243 pre=0 inter=243 invalid=0
+chb09_18.edf: windows=3600 pre=0 inter=3600 invalid=0
+chb09_19.edf: windows=1425 pre=449 inter=424 invalid=0
+{
+ "windows_saved": 56673,
+ "preictal": 1795,
+ "interictal": 54878,
+ "edges_per_graph": {
+  "mean": 8.228821484657598,
+  "min": 2,
+  "max": 150,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 15,
+ "invalid_reasons": {
+  "raw_constant_channel": 15,
+  "filtered_flat": 8,
+  "nonfinite": 0,
+  "raw_constant_only": 7
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

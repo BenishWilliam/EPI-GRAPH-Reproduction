@@ -1,0 +1,13 @@
+# Versions used for the reported runs (cloud container, CPU only, Python 3.13).
+torch==2.5.1
+torch-geometric==2.6.1
+numpy==2.2.6
+scipy==1.18.1
+scikit-learn==1.10.0
+# Tests only (filter equivalence check against MNE):
+mne==1.13.2
+pytest==9.2.0
+#
+# The data build (scripts/build_subject.py) was run separately with Python 3.10.12,
+# numpy 2.2.6 and scipy 1.15.3; it needs only numpy and scipy. Versions are recorded
+# in every manifest under results/stage_b/manifests/.

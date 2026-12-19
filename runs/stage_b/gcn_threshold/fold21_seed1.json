@@ -1,0 +1,327 @@
+{
+ "label": "REPRODUCED (Stage B run)",
+ "fold": 21,
+ "seed": 1,
+ "arch": "gcn",
+ "graph": "threshold",
+ "target": "chb23",
+ "validation_subjects": [
+  "chb09",
+  "chb06",
+  "chb16"
+ ],
+ "training_subjects": [
+  "chb01+chb21",
+  "chb02",
+  "chb03",
+  "chb04",
+  "chb05",
+  "chb07",
+  "chb08",
+  "chb10",
+  "chb11",
+  "chb12",
+  "chb13",
+  "chb14",
+  "chb15",
+  "chb17",
+  "chb18",
+  "chb19",
+  "chb20",
+  "chb22"
+ ],
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.2.6",
+  "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpu_count": 4,
+  "torch_threads": 4,
+  "deterministic": true,
+  "gpu": null,
+  "loadavg_start": [
+   3.13525390625,
+   3.57080078125,
+   3.68212890625
+  ],
+  "torch_geometric": "2.6.1",
+  "sklearn": "1.10.0",
+  "scipy": "1.18.1",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "mem_total_kb": 16473156,
+  "loadavg_end": [
+   3.55126953125,
+   3.6142578125,
+   3.6884765625
+  ]
+ },
+ "rules": {
+  "cap": 100,
+  "patience": 10,
+  "min_delta": 0.0001,
+  "lr": 0.001,
+  "batch": 64,
+  "n_min_val_inter": 123,
+  "gate": 0.88
+ },
+ "standardiser": {
+  "mu": [
+   2.179917573928833,
+   1.9913941621780396,
+   1.7558802366256714,
+   1.5938752889633179,
+   1.3748650550842285,
+   1.2356715202331543,
+   1.1742240190505981,
+   0.9598433375358582,
+   0.8326026797294617,
+   1.1793112754821777,
+   0.9066880941390991,
+   0.792179524898529
+  ],
+  "sd": [
+   0.786613404750824,
+   0.7618706226348877,
+   0.7226049900054932,
+   0.6694401502609253,
+   0.6252458095550537,
+   0.5832439064979553,
+   0.5528957843780518,
+   0.5426713228225708,
+   0.6026320457458496,
+   0.6149795651435852,
+   0.7334965467453003,
+   0.8386319279670715
+  ]
+ },
+ "m_global": {
+  "cap": 100,
+  "epochs_run": 14,
+  "stop_cause": "early stopping",
+  "time_s": 105.137146467001,
+  "curve": [
+   {
+    "epoch": 1,
+    "train_loss": 0.6465191329824357,
+    "elapsed_s": 4.500836560000607,
+    "val_loss_balanced": 0.7786782174206339,
+    "val_loss_plain": 1.0575586557388306,
+    "f1": 0.13007385466804372,
+    "f1_balanced": 0.6555024890661746,
+    "auc": 0.5108884621233578
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.6347652341648632,
+    "elapsed_s": 11.822554949001642,
+    "val_loss_balanced": 0.7677594118068832,
+    "val_loss_plain": 0.9925566911697388,
+    "f1": 0.12497187741487416,
+    "f1_balanced": 0.6365410869756528,
+    "auc": 0.49839490783588514
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.6278663719643924,
+    "elapsed_s": 19.09297228200012,
+    "val_loss_balanced": 0.7443694969848993,
+    "val_loss_plain": 0.8733649849891663,
+    "f1": 0.12127657288947612,
+    "f1_balanced": 0.6023529546924149,
+    "auc": 0.49185597791360636
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.6257089336774565,
+    "elapsed_s": 26.648799020000297,
+    "val_loss_balanced": 0.7397547535330261,
+    "val_loss_plain": 0.7615288496017456,
+    "f1": 0.1168793459157943,
+    "f1_balanced": 0.5057427991762955,
+    "auc": 0.4990080792929021
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.6242417183350301,
+    "elapsed_s": 33.937835398999596,
+    "val_loss_balanced": 0.7623908022828054,
+    "val_loss_plain": 0.8309498429298401,
+    "f1": 0.11539072006772129,
+    "f1_balanced": 0.53419142969201,
+    "auc": 0.48185458934363457
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.6216774405345102,
+    "elapsed_s": 41.34641573200133,
+    "val_loss_balanced": 0.751954826196319,
+    "val_loss_plain": 0.7119951844215393,
+    "f1": 0.10356509625126646,
+    "f1_balanced": 0.4527363572433404,
+    "auc": 0.48434624901893525
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.6204265718534301,
+    "elapsed_s": 48.68252092900002,
+    "val_loss_balanced": 0.8156594080648788,
+    "val_loss_plain": 0.6030468344688416,
+    "f1": 0.10082229513509135,
+    "f1_balanced": 0.39008041487547923,
+    "auc": 0.5018851533590611
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.6176848353725327,
+    "elapsed_s": 56.45769241100061,
+    "val_loss_balanced": 0.782319345970746,
+    "val_loss_plain": 0.7755398154258728,
+    "f1": 0.11427706199757735,
+    "f1_balanced": 0.5211876890157396,
+    "auc": 0.48798440994032555
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.616172158536512,
+    "elapsed_s": 64.092919445,
+    "val_loss_balanced": 0.7716289807981344,
+    "val_loss_plain": 0.7567477822303772,
+    "f1": 0.11973933257961662,
+    "f1_balanced": 0.5585807970712446,
+    "auc": 0.4948135612058066
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.6165248815133512,
+    "elapsed_s": 71.76185553600226,
+    "val_loss_balanced": 0.7877347876527564,
+    "val_loss_plain": 0.6583511829376221,
+    "f1": 0.12165651141175256,
+    "f1_balanced": 0.4928387639404864,
+    "auc": 0.5251533329975768
+   },
+   {
+    "epoch": 11,
+    "train_loss": 0.6144624295409961,
+    "elapsed_s": 79.53678494000269,
+    "val_loss_balanced": 0.7707422861843035,
+    "val_loss_plain": 0.7267022132873535,
+    "f1": 0.1278077615008995,
+    "f1_balanced": 0.583205211666071,
+    "auc": 0.5308813382774344
+   },
+   {
+    "epoch": 12,
+    "train_loss": 0.6136334936723289,
+    "elapsed_s": 87.09753774000274,
+    "val_loss_balanced": 0.8194960793721285,
+    "val_loss_plain": 0.6425648927688599,
+    "f1": 0.11816334823242584,
+    "f1_balanced": 0.4954307391860502,
+    "auc": 0.518490151905369
+   },
+   {
+    "epoch": 13,
+    "train_loss": 0.6134448728559823,
+    "elapsed_s": 94.43752002200199,
+    "val_loss_balanced": 0.8438295482173728,
+    "val_loss_plain": 0.6471060514450073,
+    "f1": 0.11916583912611718,
+    "f1_balanced": 0.4821433488140498,
+    "auc": 0.5207760384861699
+   },
+   {
+    "epoch": 14,
+    "train_loss": 0.61176549174399,
+    "elapsed_s": 101.78708980600277,
+    "val_loss_balanced": 0.8284495979776778,
+    "val_loss_plain": 0.6725326180458069,
+    "f1": 0.12338439095550693,
+    "f1_balanced": 0.5381744091443804,
+    "auc": 0.5286759750476389
+   }
+  ],
+  "selected_epoch": 4,
+  "eligible_epochs": [],
+  "trivial_val_f1_balanced": 0.6666666666655703,
+  "converged": true,
+  "flag": "M_Global: no eligible epoch; best-validation-loss checkpoint (M-1)",
+  "best_val_loss_epoch": 4,
+  "selection_rule": "M-1: no eligible epoch; lowest balanced val loss",
+  "val_at_selected": {
+   "f1": 0.1168793459157943,
+   "f1_balanced": 0.5057427991762955,
+   "auc": 0.4990080792929021,
+   "val_loss_balanced": 0.7397547535330261
+  },
+  "n_train": 575791,
+  "n_val": 115639
+ },
+ "target_counts": {
+  "train": {
+   "preictal": 866,
+   "interictal": 70
+  },
+  "val": {
+   "preictal": 450,
+   "interictal": 16
+  },
+  "test": {
+   "preictal": 898,
+   "interictal": 15637
+  }
+ },
+ "validation_usable": false,
+ "validation_flag": "validation insufficient: 16 inter-ictal windows (minimum 123)",
+ "zero_shot": {
+  "val": null,
+  "test": {
+   "n": 16535,
+   "n_preictal": 898,
+   "n_interictal": 15637,
+   "recall": 0.1514476614699332,
+   "precision": 0.032606089666746586,
+   "f1": 0.05365949891497337,
+   "f1_balanced": 0.21489718517824838,
+   "specificity": 0.7419581761207392,
+   "auc": 0.49367555650445316,
+   "false_positive_windows_per_hour": 232.23764149133464
+  }
+ },
+ "strategies": {
+  "S1": {
+   "status": "halted",
+   "reason": "validation insufficient (R-1)",
+   "calibration": {
+    "pseudo_targets_used": [],
+    "selected_epochs": [],
+    "fixed_epochs": null,
+    "flag": "NOT CALIBRATABLE: halted for owner decision (E-4)"
+   },
+   "first_attempt": null
+  },
+  "S2": {
+   "status": "halted",
+   "reason": "validation insufficient (R-1)",
+   "calibration": {
+    "pseudo_targets_used": [],
+    "selected_epochs": [],
+    "fixed_epochs": null,
+    "flag": "NOT CALIBRATABLE: halted for owner decision (E-4)"
+   },
+   "first_attempt": null
+  },
+  "S4": {
+   "status": "halted",
+   "reason": "validation insufficient (R-1)",
+   "calibration": {
+    "pseudo_targets_used": [],
+    "selected_epochs": [],
+    "fixed_epochs": null,
+    "flag": "NOT CALIBRATABLE: halted for owner decision (E-4)"
+   },
+   "first_attempt": null
+  }
+ }
+}

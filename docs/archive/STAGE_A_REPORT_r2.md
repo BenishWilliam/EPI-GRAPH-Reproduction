@@ -1,0 +1,161 @@
+# Stage A report: chb01 only (spec v0.3), revision 2
+
+Revision 2 (2026-12-15) applies your decisions D-1 (30 min post-ictal exclusion), D-2 (threshold unchanged; evidence in §5a) and D-3 (chronological validation from adaptation data only; §7a). chb01 was rebuilt into `data_processed/r2_d1d3/`; the first build in `data_processed/` and the first pilot result are kept unchanged. Revision 1 of this report is in `docs/archive/STAGE_A_REPORT_r1.md`. Sections 2-8 below describe the first build unless marked "rev 2".
+
+Date: 2026-12-14. Scope: chb01 only, as instructed. No other patient was processed. No original file was changed, moved or deleted; all outputs are inside `EPI_GRAPH_reconstruction/`.
+
+Result labels used here: **Reproduced** (none yet), **Preliminary** (the pilot in §7), **Simulated** (none). No published number is reproduced or compared in this report.
+
+## 1. What was run, and where
+
+| Step | Where | Outcome |
+|---|---|---|
+| Unit tests, preprocessing (16) | your computer (Python 3.10, numpy 2.2.6, scipy 1.15.3) and container | all pass |
+| Filter vs MNE 1.13.2 (2) | container (MNE is not on your computer) | pass: identical coefficients (atol 1e-12) and identical filtered signal |
+| Model tests (6) | container (torch 2.5.1, torch_geometric 2.6.1) | all pass |
+| chb01 graph build | your computer, next to the raw EDFs | 42/42 files processed, ~70 s per pass |
+| Preliminary pilot | container, on a subset copied from your computer | see §7 |
+
+Commands: `python -m unittest tests.test_pipeline tests.test_against_mne tests.test_models`; `python scripts/build_subject.py --raw <data/raw> --case chb01 --out data_processed [--max-seconds 140]` (files are cached, so a re-run resumes); `python scripts/pilot_within_subject.py --data ... --manifest ... --out results/preliminary/chb01_pilot.json`.
+
+## 2. Data loading and patient identification
+
+- Source: `data/raw/chb01` (42 EDF files, `chb01-summary.txt`). EDFs are read by a small numpy reader (`src/epigraph/data/edf.py`), read-only.
+- Integrity: all 42 files match PhysioNet's `SHA256SUMS.txt`.
+- Timeline: absolute time from the summary file start/end times (handles the midnight roll-over). Recorded: 40.6 h in 42 files (two short files: chb01_20 44 min, chb01_26 39 min, chb01_27 10 min).
+- Seizures: 7, all leading (gaps from the previous seizure's end are >= 30 min). Pre-ictal coverage 100 % for all 7 (none dropped by the 50 % rule).
+- chb21 (same person, recorded 1.5 years later) was not touched; it is merged with chb01 only at the LOPO stage.
+
+## 3. Channels and graph construction
+
+- Every file has the same 23 labels in the canonical order, including the duplicated `T8-P8` (positions 15 and 23). All 23 are used as nodes (O-1). Sampling rate 256 Hz in every file. No file skipped.
+- Graph per window: Pearson correlation of the 23 filtered signals, edge if |r| > 0.70, undirected, binary, no stored self-loops.
+- Edges per graph: mean 11.6, min 2, max 173 (of 253 possible). No graph without edges. Note: the two T8-P8 copies are identical signals (r = 1), so every graph has at least that edge; that is why the minimum is never 0.
+
+## 4. Filtering and windowing
+
+- Zero-phase FIR band-pass 0.5-40 Hz, built exactly like MNE's default (Hamming firwin, 1,691 taps). The first version did not match MNE (MNE builds the band-pass as the difference of two low-pass filters of different lengths); fixed, and now identical to MNE.
+- Each file is filtered as a whole. The filter reaches 3.30 s into the past and future; the guard band at chronological boundaries is therefore one 4 s window, dropped on each side.
+- Windows: 4 s, no overlap. 36,496 windows in total; 7,178 excluded (ictal, horizon, within 1 h of a seizure but not pre-ictal); 29,318 labelled, of which 3 were invalid, leaving 29,315.
+
+| | windows | hours |
+|---|---|---|
+| Pre-ictal (7 seizures) | 3,064 | 3.4 |
+| Inter-ictal (>= 1 h from any seizure) | 26,251 | 29.2 |
+| Invalid (flat channel / NaN / Inf), removed | 3 (chb01_42) | |
+
+## 5. Features
+
+- Welch PSD (Hann, 512-sample segments, 50 % overlap), trapezoid integration over 12 equal-third sub-bands, log10. Array: 29,315 x 23 x 12, all finite.
+- Data-quality note: 11 inter-ictal windows (chb01_40, chb01_42) have extremely low power on all channels (log10 power down to -10.8, against a median of 1.4). They passed the flat-channel check (std < 0.001 µV), which is too permissive for these recordings. Not removed; see decision D-2.
+
+## 6. Model architecture (checks only, no M_Global trained yet)
+
+- `GlobalGAT`: GATConv(12->64, 4 heads) -> ELU -> GATConv(256->64, 1 head) -> ELU -> mean pool -> 64-32-2 head; dropout 0.6; 22,562 parameters. `StudentGCN` (S2) is smaller.
+- Tests: output shapes; gradients reach every parameter; S1 changes only the head; S3/S4 change GAT layers and head; S2 teacher frozen; **the teacher model is unchanged after every strategy** (fixes the original bug where the "fine-tuned" model was the teacher); S3 salience from layer-2 attention, top-5 nodes, induced 5-node sub-graph.
+
+## 7. Preliminary pilot (within chb01; not the paper's protocol)
+
+**Label: Preliminary.** A fresh GlobalGAT trained on earlier chb01 data and tested on later chb01 data. Not LOPO, no M_Global, not S1-S4. Not comparable with any published number. Purpose: check the pipeline end to end.
+
+- Data: all 3,064 pre-ictal windows and every 9th inter-ictal window (2,917), because the full file is too large to copy off your computer. So the test set does not have the natural class ratio; F1 depends on that ratio, specificity and AUC do not.
+- Split: seizures 1-4 adaptation, seizures 5-7 test (split at 16.1 h), guard bands applied, no time overlap (asserted).
+- Training as spec §9: Adam 1e-3, batch 64, balanced epochs, best validation F1, stop after 10 epochs without validation-loss improvement. 3 seeds.
+
+| Test part (seizures 5-7) | mean ± sd over 3 seeds |
+|---|---|
+| F1 (pre-ictal) | 0.727 ± 0.002 |
+| Sensitivity | 0.752 ± 0.004 |
+| Specificity | 0.779 ± 0.004 |
+| AUC | 0.798 ± 0.005 |
+
+Reading: the model learns a signal that carries over to later, unseen seizures of the same person. Validation F1 was 0.99, much higher than test, because validation windows sit right next to training windows in time; validation is optimistic within one subject (see D-3). Training took 3-5 s per seed on CPU.
+
+## 8. Errors found and fixed during Stage A
+
+1. **Filter did not match MNE** (coefficients and output). Fixed; verified identical.
+2. **Pre-ictal windows overlapped an earlier seizure.** Pre-ictal (35 min before onset incl. horizon) is longer than the 30 min leading-seizure gap, so seizure 2's pre-ictal reached back into seizure 1 (10 windows were ictal). Fixed: any window overlapping a seizure is now excluded; unit test added.
+3. **Background job stopped** when the remote call ended. Fixed with per-file caching and a time budget; the build resumes where it stopped.
+
+## 4a. Rev 2: chb01 rebuilt with D-1 and D-3
+
+- Usable leading seizures: **5 of 7** (seizures 1, 3, 5, 6, 7 in time order). Seizure 2 keeps 1 % of its pre-ictal period and seizure 4 keeps 41 % after the 30 min post-ictal exclusion; both fall below the 50 % rule and are dropped.
+- Windows: 28,431 kept: **2,180 pre-ictal** (2.4 h) and 26,251 inter-ictal (unchanged). 3 invalid windows removed (unchanged). Edges per graph: mean 11.6, min 2, max 173; none empty.
+- D-3 split (counts from the build manifest):
+
+| Part | Windows | Pre-ictal | Inter-ictal | Seizures |
+|---|---|---|---|---|
+| Adaptation-train | 10,710 | 898 | 9,812 | 1, 3 |
+| Adaptation-validation | 614 | 448 | **166** | 5 |
+| Test (never used before testing) | 17,107 | 834 | 16,273 | 6, 7 |
+| Dropped at boundaries | 0 | | | |
+
+  Both boundaries fall inside excluded ictal/post-ictal time, so the boundary gap removed no windows; no window lies within 7.3 s (one window plus filter reach) of a boundary on the other side.
+- **Limitation (documented, test data not borrowed):** the validation block has only 166 inter-ictal windows (11 min), all from one stretch between 1 h after seizure 4 and 1 h before seizure 5.
+
+## 5a. Rev 2: D-2 evidence, the 11 low-power windows
+
+Criterion: any feature below log10 power -3 (median of all features 1.4). All 11 are inter-ictal, in chb01_40 (1) and chb01_42 (10). Full numbers: `results/stage_a/chb01_low_power_windows.json`.
+
+| File, start (s) | Channels with a low feature | Lowest feature | Raw std, lowest channel (µV) | Raw std, median channel (µV) | Distinct raw values, lowest channel | Reading |
+|---|---|---|---|---|---|---|
+| chb01_40, 1120 | 4 | -3.4 | 8.4 | 27.8 | 74 | normal amplitude; one weak sub-band. Looks like valid EEG |
+| chb01_42, 2304 | 1 | -3.1 | 5.9 | 11.2 | 66 | as above, valid |
+| chb01_42, 2392 | 16 | -9.9 | 0 | 0 | 1 | 16 channels exactly constant: signal dropout |
+| chb01_42, 2396 | 23 | -9.3 | 0 | 0 | 1 | 21 channels exactly constant: dropout |
+| chb01_42, 2460 | 1 | -6.4 | 0 | 24.5 | 1 | one channel exactly constant, others normal |
+| chb01_42, 2468 | 1 | -8.5 | 0 | 21.5 | 1 | one channel exactly constant |
+| chb01_42, 2616 | 23 | -8.9 | 0 | 0 | 1 | all 23 channels constant (peak-to-peak 0 µV): full dropout |
+| chb01_42, 2628 | 3 | -8.6 | 0 | 30.0 | 1 | 3 channels exactly constant |
+| chb01_42, 2648 | 1 | -10.8 | 0 | 43.2 | 1 | one channel exactly constant |
+| chb01_42, 2660 | 1 | -5.5 | 2.2 | 32.6 | 42 | very low amplitude but varying; could be valid |
+| chb01_42, 2912 | 1 | -3.8 | 26.3 | 59.0 | 176 | normal amplitude; valid |
+
+What this shows:
+- 7 of the 11 contain channels whose **raw** samples are exactly constant (one repeated value for the whole 4 s). That is recording dropout, not low-amplitude EEG. The other 4 vary normally and should stay.
+- The current flat check missed them because it is applied to the **filtered** signal. The filter spreads up to 3.3 s of neighbouring signal into a flat stretch (filtered std up to 11 µV on a channel that is constant in the raw file), so those windows carry filter artefacts, not EEG.
+- So the evidence does **not** support raising the threshold to 1 µV (that could also hit window 2660). It supports a different check: mark a window invalid when any channel is exactly constant in the raw data. In chb01 this would remove exactly these 7 windows (all inter-ictal) and nothing else (rebuild diagnostic `raw_constant_channels`). Nothing has been removed; your decision is needed.
+
+## 7a. Rev 2: preliminary pilot with D-1 labels and D-3 validation
+
+**Label: Preliminary.** Same design as §7 (within chb01, fresh GAT, 3 seeds), but now on **all** windows, so the test part has its natural ratio (834 pre-ictal of 17,107, 4.9 %). Features were copied as float16 (max error 0.004 in log10 power). Result: `results/preliminary/chb01_pilot_r2.json`.
+
+| Test part (seizures 6, 7) | mean over 3 seeds |
+|---|---|
+| F1 (pre-ictal) | 0.167 |
+| Sensitivity | 0.917 |
+| Specificity | 0.535 |
+| AUC | 0.771 |
+
+What happened, plainly:
+- On validation, the model ranked the 166 inter-ictal windows **above** the pre-ictal ones (validation AUC about 0.00 in every epoch, specificity 0). Validation loss rose from the first epoch, training stopped at epoch 11, and the best-F1 checkpoint was epoch 2 in all seeds, chosen because predicting almost everything as pre-ictal scores well on a validation set that is 73 % pre-ictal.
+- The selected models are therefore barely trained and biased towards "pre-ictal", which explains high sensitivity, low specificity and low F1 at the natural class ratio. AUC 0.77 shows some ranking ability remains.
+- The first pilot's F1 0.73 is **not** comparable: it used 1 in 9 inter-ictal windows and a validation set adjacent to training data.
+- Conclusion for the method, not the model: in chb01 the D-3 validation block is too small and unrepresentative for model selection. This is the limitation D-3 asked me to document; no test data were used to work around it.
+
+## 9. Decisions needed from you (rev 2)
+
+- **D-2 follow-up.** Treat a window as invalid when any channel's raw samples are exactly constant (removes 7 dropout windows in chb01), keeping the filtered-signal check as well. Recommended.
+- **D-3 follow-up: validation content.** Options, all from adaptation data only, test untouched:
+  1. Keep the current block and accept the limitation (chb01: 166 inter-ictal validation windows; selection unreliable, as shown above).
+  2. Pre-ictal validation = last adaptation seizure (as now); inter-ictal validation = the chronologically last 20 % of adaptation inter-ictal windows (chb01: 1,996 windows from 11.5-13.5 h and 16.3-16.5 h), each block separated by the same boundary gap. Training would then contain seizure 3's pre-ictal period, which lies after part of the validation inter-ictal data, so the order is not strictly chronological.
+  3. Select on validation loss or AUC rather than F1 (less sensitive to the class mix), with option 1 or 2.
+- **O-8** (ACAS selection data) is still open and depends on the D-3 answer.
+
+## 9-r1. Decisions from revision 1 (answered)
+
+
+- **D-1 Post-ictal exclusion for pre-ictal windows.** Spec §5 excludes "post-ictal" windows but gives no length, and the current build only removes ictal windows. In chb01, seizure 2's pre-ictal period is almost all within 30 min after seizure 1, and seizure 4's starts 12.5 min after seizure 3. Effect on chb01 usable seizures: 0 min (current) 7; 10 min 7; 30 min 5 (seizure 2 at 1 %, seizure 4 at 41 % coverage, both dropped); 60 min 5. Recommendation: 30 min, the same as the leading-seizure gap.
+- **D-2 Stricter flat-signal check.** Raise the invalid-window threshold from std < 0.001 µV to std < 1 µV on any channel (would remove the 11 near-flat windows). Recommendation: yes; it is a validity check, not a method parameter.
+- **D-3 Validation rule (§10.2).** The spec's rule (last 20 % of the adaptation part by time) gives a validation set with **no inter-ictal windows** for chb01 (574 windows, all pre-ictal). The pilot used the last 20 % of each class instead. Recommendation: adopt "last 20 % of each class within the adaptation part", with guard bands.
+- **O-8 (still open).** ACAS selects using the validation part and reports test F1 of the chosen strategy. Note D-3: within-subject validation is optimistic, which affects ACAS selection too.
+
+## 10. Limitations
+
+- The pilot used a subsample (all pre-ictal, 1/9 of inter-ictal); F1 is not at the natural ratio.
+- MNE comparison ran in the container, not on your computer (same code, same numpy).
+- Nothing about the paper's results is tested yet: that needs M_Global trained with LOPO (Stage B onward).
+
+## 11. Next step (after your review)
+
+Apply your answers to the D-2 and D-3 follow-ups, rebuild chb01 once more if needed, and wait for your approval before processing chb02-chb23.

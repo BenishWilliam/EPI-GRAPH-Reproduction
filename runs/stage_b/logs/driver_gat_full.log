@@ -1,0 +1,138 @@
+2026-12-16T10:53:55Z start gat full fold 0 seed 0
+2026-12-16T11:06:32Z end rc=0 fold 0 seed 0
+2026-12-16T11:06:33Z start gat full fold 1 seed 0
+2026-12-16T11:08:57Z paused by Claude after fold 1 seed 0 started (12.5 min/run); noise check + attribution first, then resume
+2026-12-16T11:16:44Z start gat full fold 1 seed 0
+2026-12-16T11:28:01Z end rc=0 fold 1 seed 0
+2026-12-16T11:28:01Z start gat full fold 2 seed 0
+2026-12-16T11:49:06Z end rc=0 fold 2 seed 0
+2026-12-16T11:49:06Z start gat full fold 3 seed 0
+2026-12-16T12:14:21Z end rc=0 fold 3 seed 0
+2026-12-16T12:14:21Z start gat full fold 4 seed 0
+2026-12-16T15:04:31Z start gat full fold 4 seed 0
+2026-12-16T15:27:27Z end rc=0 fold 4 seed 0
+2026-12-16T15:27:27Z start gat full fold 5 seed 0
+2026-12-16T15:44:41Z end rc=0 fold 5 seed 0
+2026-12-16T15:44:41Z start gat full fold 6 seed 0
+2026-12-16T15:56:28Z end rc=0 fold 6 seed 0
+2026-12-16T15:56:28Z start gat full fold 7 seed 0
+2026-12-16T16:06:52Z end rc=0 fold 7 seed 0
+2026-12-16T16:06:52Z start gat full fold 8 seed 0
+2026-12-16T16:36:20Z end rc=0 fold 8 seed 0
+2026-12-16T16:36:20Z start gat full fold 9 seed 0
+2026-12-16T16:52:45Z end rc=0 fold 9 seed 0
+2026-12-16T16:52:45Z start gat full fold 10 seed 0
+2026-12-16T17:05:24Z end rc=0 fold 10 seed 0
+2026-12-16T17:05:24Z start gat full fold 11 seed 0
+2026-12-16T17:20:17Z end rc=0 fold 11 seed 0
+2026-12-16T17:20:17Z start gat full fold 12 seed 0
+2026-12-16T17:32:30Z end rc=0 fold 12 seed 0
+2026-12-16T17:32:30Z start gat full fold 13 seed 0
+2026-12-16T17:43:13Z end rc=0 fold 13 seed 0
+2026-12-16T17:43:13Z start gat full fold 14 seed 0
+2026-12-16T18:00:12Z end rc=0 fold 14 seed 0
+2026-12-16T18:00:12Z start gat full fold 15 seed 0
+2026-12-16T18:13:20Z end rc=0 fold 15 seed 0
+2026-12-16T18:13:20Z start gat full fold 16 seed 0
+2026-12-16T18:23:11Z end rc=0 fold 16 seed 0
+2026-12-16T18:23:11Z start gat full fold 17 seed 0
+2026-12-16T18:43:22Z end rc=0 fold 17 seed 0
+2026-12-16T18:43:23Z start gat full fold 18 seed 0
+2026-12-16T19:02:29Z end rc=0 fold 18 seed 0
+2026-12-16T19:02:29Z start gat full fold 19 seed 0
+2026-12-16T19:21:35Z end rc=0 fold 19 seed 0
+2026-12-16T19:21:35Z start gat full fold 20 seed 0
+2026-12-16T19:33:43Z end rc=0 fold 20 seed 0
+2026-12-16T19:33:43Z start gat full fold 21 seed 0
+2026-12-16T19:58:45Z end rc=0 fold 21 seed 0
+2026-12-16T19:58:45Z start gat full fold 0 seed 1
+2026-12-16T20:13:14Z end rc=0 fold 0 seed 1
+2026-12-16T20:13:14Z start gat full fold 1 seed 1
+2026-12-16T20:22:13Z end rc=0 fold 1 seed 1
+2026-12-16T20:22:13Z start gat full fold 2 seed 1
+2026-12-16T20:44:48Z environment restart; fold 2 seed 1 interrupted, resuming
+2026-12-16T20:44:49Z start gat full fold 2 seed 1
+2026-12-16T21:13:47Z end rc=0 fold 2 seed 1
+2026-12-16T21:13:47Z start gat full fold 3 seed 1
+2026-12-16T21:43:25Z end rc=0 fold 3 seed 1
+2026-12-16T21:43:25Z start gat full fold 4 seed 1
+2026-12-16T22:15:08Z end rc=0 fold 4 seed 1
+2026-12-16T22:15:08Z start gat full fold 5 seed 1
+2026-12-16T22:30:03Z end rc=0 fold 5 seed 1
+2026-12-16T22:30:03Z start gat full fold 6 seed 1
+2026-12-16T22:41:42Z end rc=0 fold 6 seed 1
+2026-12-16T22:41:42Z start gat full fold 7 seed 1
+2026-12-16T22:57:28Z end rc=0 fold 7 seed 1
+2026-12-16T22:57:28Z start gat full fold 8 seed 1
+2026-12-16T23:10:39Z end rc=0 fold 8 seed 1
+2026-12-16T23:10:39Z start gat full fold 9 seed 1
+2026-12-16T23:26:19Z end rc=0 fold 9 seed 1
+2026-12-16T23:26:19Z start gat full fold 10 seed 1
+2026-12-16T23:41:26Z end rc=0 fold 10 seed 1
+2026-12-16T23:41:26Z start gat full fold 11 seed 1
+2026-12-16T23:55:31Z end rc=0 fold 11 seed 1
+2026-12-16T23:55:31Z start gat full fold 12 seed 1
+2026-12-17T00:07:47Z end rc=0 fold 12 seed 1
+2026-12-17T00:07:47Z start gat full fold 13 seed 1
+2026-12-17T00:18:34Z end rc=0 fold 13 seed 1
+2026-12-17T00:18:34Z start gat full fold 14 seed 1
+2026-12-17T00:35:53Z end rc=0 fold 14 seed 1
+2026-12-17T00:35:53Z start gat full fold 15 seed 1
+2026-12-17T00:50:03Z end rc=0 fold 15 seed 1
+2026-12-17T00:50:03Z start gat full fold 16 seed 1
+2026-12-17T01:04:21Z end rc=0 fold 16 seed 1
+2026-12-17T01:04:21Z start gat full fold 17 seed 1
+2026-12-17T01:22:51Z end rc=0 fold 17 seed 1
+2026-12-17T01:22:51Z start gat full fold 18 seed 1
+2026-12-17T01:34:26Z end rc=0 fold 18 seed 1
+2026-12-17T01:34:26Z start gat full fold 19 seed 1
+2026-12-17T02:05:37Z end rc=0 fold 19 seed 1
+2026-12-17T02:05:38Z start gat full fold 20 seed 1
+2026-12-17T02:17:02Z end rc=0 fold 20 seed 1
+2026-12-17T02:17:02Z start gat full fold 21 seed 1
+2026-12-17T02:36:22Z end rc=0 fold 21 seed 1
+2026-12-17T02:36:22Z start gat full fold 0 seed 2
+2026-12-17T02:47:53Z end rc=0 fold 0 seed 2
+2026-12-17T02:47:53Z start gat full fold 1 seed 2
+2026-12-17T03:01:21Z end rc=0 fold 1 seed 2
+2026-12-17T03:01:21Z start gat full fold 2 seed 2
+2026-12-17T03:34:22Z end rc=0 fold 2 seed 2
+2026-12-17T03:34:23Z start gat full fold 3 seed 2
+2026-12-17T03:51:42Z end rc=0 fold 3 seed 2
+2026-12-17T03:51:42Z start gat full fold 4 seed 2
+2026-12-17T04:19:51Z end rc=0 fold 4 seed 2
+2026-12-17T04:19:51Z start gat full fold 5 seed 2
+2026-12-17T04:38:00Z end rc=0 fold 5 seed 2
+2026-12-17T04:38:00Z start gat full fold 6 seed 2
+2026-12-17T04:51:00Z end rc=0 fold 6 seed 2
+2026-12-17T04:51:00Z start gat full fold 7 seed 2
+2026-12-17T05:01:08Z end rc=0 fold 7 seed 2
+2026-12-17T05:01:08Z start gat full fold 8 seed 2
+2026-12-17T05:19:25Z end rc=0 fold 8 seed 2
+2026-12-17T05:19:25Z start gat full fold 9 seed 2
+2026-12-17T05:40:45Z end rc=0 fold 9 seed 2
+2026-12-17T05:40:45Z start gat full fold 10 seed 2
+2026-12-17T05:57:48Z end rc=0 fold 10 seed 2
+2026-12-17T05:57:49Z start gat full fold 11 seed 2
+2026-12-17T06:11:23Z end rc=0 fold 11 seed 2
+2026-12-17T06:11:23Z start gat full fold 12 seed 2
+2026-12-17T06:21:12Z end rc=0 fold 12 seed 2
+2026-12-17T06:21:12Z start gat full fold 13 seed 2
+2026-12-17T06:31:55Z end rc=0 fold 13 seed 2
+2026-12-17T06:31:55Z start gat full fold 14 seed 2
+2026-12-17T06:47:13Z end rc=0 fold 14 seed 2
+2026-12-17T06:47:13Z start gat full fold 15 seed 2
+2026-12-17T06:59:54Z end rc=0 fold 15 seed 2
+2026-12-17T06:59:54Z start gat full fold 16 seed 2
+2026-12-17T07:14:24Z end rc=0 fold 16 seed 2
+2026-12-17T07:14:24Z start gat full fold 17 seed 2
+2026-12-17T07:30:29Z end rc=0 fold 17 seed 2
+2026-12-17T07:30:29Z start gat full fold 18 seed 2
+2026-12-17T07:42:08Z end rc=0 fold 18 seed 2
+2026-12-17T07:42:08Z start gat full fold 19 seed 2
+2026-12-17T08:04:44Z end rc=0 fold 19 seed 2
+2026-12-17T08:04:44Z start gat full fold 20 seed 2
+2026-12-17T08:15:18Z end rc=0 fold 20 seed 2
+2026-12-17T08:15:18Z start gat full fold 21 seed 2
+2026-12-17T08:32:56Z end rc=0 fold 21 seed 2
+2026-12-17T08:32:56Z ALL DONE

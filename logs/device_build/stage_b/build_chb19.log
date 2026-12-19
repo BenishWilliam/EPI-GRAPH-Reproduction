@@ -1,0 +1,105 @@
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb19_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_09.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb19_10.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb19_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_11.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_13.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_14.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_15.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb19_16.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb19_01.edf: skipped: missing channels ['P7-T7', 'T7-FT9', 'FT9-FT10', 'FT10-T8', 'T8-P8']
+chb19_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_09.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb19_10.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb19_10.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_11.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_12.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_13.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_14.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_15.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_16.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_17.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_18.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_19.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_20.edf: windows=900 pre=0 inter=900 invalid=0
+time budget reached before chb19_21.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb19_21.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_22.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_23.edf: windows=900 pre=0 inter=900 invalid=0
+Killed
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb19_24.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_25.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_26.edf: windows=900 pre=0 inter=900 invalid=1
+chb19_27.edf: windows=900 pre=0 inter=900 invalid=0
+chb19_28.edf: windows=903 pre=0 inter=0 invalid=0
+chb19_29.edf: windows=900 pre=450 inter=0 invalid=0
+chb19_30.edf: windows=833 pre=449 inter=0 invalid=0
+{
+ "windows_saved": 24298,
+ "preictal": 899,
+ "interictal": 23399,
+ "edges_per_graph": {
+  "mean": 22.868054983949296,
+  "min": 2,
+  "max": 140,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 1,
+ "invalid_reasons": {
+  "raw_constant_channel": 1,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 1
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

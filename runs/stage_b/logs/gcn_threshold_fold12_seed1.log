@@ -1,0 +1,5 @@
+M_Global: epochs 13 selected 3 time 80s
+S1: epochs 11 sel 1 fallback False time 1s test f1 not computable
+S2: epochs 21 sel 11 fallback False time 1s test f1 not computable
+S4: epochs 14 sel 4 fallback False time 1s test f1 not computable
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gcn_threshold/fold12_seed1.json

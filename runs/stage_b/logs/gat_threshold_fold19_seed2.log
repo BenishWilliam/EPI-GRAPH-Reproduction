@@ -1,0 +1,7 @@
+M_Global: epochs 19 selected 9 time 172s
+S1: epochs 14 sel 14 fallback False time 2s test f1 0.3148854961832061
+S2: epochs 19 sel 2 fallback False time 2s test f1 0.418590882178804
+S3: epochs 13 sel 3 fallback False time 2s test f1 0.27065026362038663
+S4: epochs 11 sel 6 fallback False time 2s test f1 0.28410596026490065
+ACAS: S3 
+wrote <PROJECT_ROOT>/EPI_GRAPH_reconstruction/runs/stage_b/gat_threshold/fold19_seed2.json

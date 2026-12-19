@@ -1,0 +1,278 @@
+{
+ "chb01": {
+  "files": 42,
+  "recorded_h": 40.6,
+  "seizures": 7,
+  "leading": 7,
+  "usable": 5,
+  "dropped_low_coverage": 2,
+  "adapt_test_split": [
+   3,
+   2
+  ]
+ },
+ "chb02": {
+  "files": 36,
+  "recorded_h": 35.3,
+  "seizures": 3,
+  "leading": 3,
+  "usable": 3,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb03": {
+  "files": 38,
+  "recorded_h": 38.0,
+  "seizures": 7,
+  "leading": 7,
+  "usable": 6,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   3,
+   3
+  ]
+ },
+ "chb04": {
+  "files": 42,
+  "recorded_h": 156.1,
+  "seizures": 4,
+  "leading": 4,
+  "usable": 3,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb05": {
+  "files": 39,
+  "recorded_h": 39.0,
+  "seizures": 5,
+  "leading": 5,
+  "usable": 5,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   3,
+   2
+  ]
+ },
+ "chb06": {
+  "files": 18,
+  "recorded_h": 66.7,
+  "seizures": 10,
+  "leading": 10,
+  "usable": 10,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   5,
+   5
+  ]
+ },
+ "chb07": {
+  "files": 19,
+  "recorded_h": 67.1,
+  "seizures": 3,
+  "leading": 3,
+  "usable": 3,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb08": {
+  "files": 20,
+  "recorded_h": 20.0,
+  "seizures": 5,
+  "leading": 5,
+  "usable": 5,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   3,
+   2
+  ]
+ },
+ "chb09": {
+  "files": 19,
+  "recorded_h": 67.9,
+  "seizures": 4,
+  "leading": 4,
+  "usable": 4,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   2,
+   2
+  ]
+ },
+ "chb10": {
+  "files": 25,
+  "recorded_h": 50.0,
+  "seizures": 7,
+  "leading": 7,
+  "usable": 7,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   4,
+   3
+  ]
+ },
+ "chb11": {
+  "files": 35,
+  "recorded_h": 34.8,
+  "seizures": 3,
+  "leading": 3,
+  "usable": 2,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   1,
+   1
+  ]
+ },
+ "chb12": {
+  "files": 24,
+  "recorded_h": 23.7,
+  "seizures": 40,
+  "leading": 11,
+  "usable": 10,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   5,
+   5
+  ]
+ },
+ "chb13": {
+  "files": 33,
+  "recorded_h": 33.0,
+  "seizures": 12,
+  "leading": 8,
+  "usable": 4,
+  "dropped_low_coverage": 4,
+  "adapt_test_split": [
+   2,
+   2
+  ]
+ },
+ "chb14": {
+  "files": 26,
+  "recorded_h": 26.0,
+  "seizures": 8,
+  "leading": 6,
+  "usable": 5,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   3,
+   2
+  ]
+ },
+ "chb15": {
+  "files": 40,
+  "recorded_h": 40.0,
+  "seizures": 20,
+  "leading": 14,
+  "usable": 9,
+  "dropped_low_coverage": 5,
+  "adapt_test_split": [
+   5,
+   4
+  ]
+ },
+ "chb16": {
+  "files": 19,
+  "recorded_h": 19.0,
+  "seizures": 10,
+  "leading": 5,
+  "usable": 3,
+  "dropped_low_coverage": 2,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb17": {
+  "files": 21,
+  "recorded_h": 21.0,
+  "seizures": 3,
+  "leading": 3,
+  "usable": 3,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb18": {
+  "files": 36,
+  "recorded_h": 35.6,
+  "seizures": 6,
+  "leading": 4,
+  "usable": 3,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb19": {
+  "files": 30,
+  "recorded_h": 29.9,
+  "seizures": 3,
+  "leading": 3,
+  "usable": 2,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   1,
+   1
+  ]
+ },
+ "chb20": {
+  "files": 29,
+  "recorded_h": 27.6,
+  "seizures": 8,
+  "leading": 6,
+  "usable": 5,
+  "dropped_low_coverage": 1,
+  "adapt_test_split": [
+   3,
+   2
+  ]
+ },
+ "chb21": {
+  "files": 33,
+  "recorded_h": 32.8,
+  "seizures": 4,
+  "leading": 4,
+  "usable": 4,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   2,
+   2
+  ]
+ },
+ "chb22": {
+  "files": 31,
+  "recorded_h": 31.0,
+  "seizures": 3,
+  "leading": 3,
+  "usable": 3,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   2,
+   1
+  ]
+ },
+ "chb23": {
+  "files": 9,
+  "recorded_h": 26.6,
+  "seizures": 7,
+  "leading": 5,
+  "usable": 5,
+  "dropped_low_coverage": 0,
+  "adapt_test_split": [
+   3,
+   2
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb16_01.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_02.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_03.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_04.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_05.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_06.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_07.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_08.edf: windows=900 pre=0 inter=900 invalid=0
+chb16_09.edf: windows=900 pre=0 inter=574 invalid=0
+chb16_10.edf: windows=900 pre=449 inter=0 invalid=0
+chb16_11.edf: windows=900 pre=0 inter=0 invalid=0
+time budget reached before chb16_12.edf; re-run to resume
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:79: RuntimeWarning: divide by zero encountered in divide
+  gain = (pmax_f - pmin_f) / (dmax_f - dmin_f)
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:80: RuntimeWarning: invalid value encountered in multiply
+  offset = pmin_f - gain * dmin_f
+<PROJECT_ROOT>/EPI_GRAPH_reconstruction/src/epigraph/data/edf.py:81: RuntimeWarning: invalid value encountered in multiply
+  data = dig * gain[:, None] + offset[:, None]
+chb16_12.edf: windows=900 pre=0 inter=619 invalid=0
+chb16_13.edf: windows=900 pre=59 inter=465 invalid=0
+chb16_14.edf: windows=900 pre=388 inter=0 invalid=0
+chb16_15.edf: windows=900 pre=219 inter=0 invalid=0
+chb16_16.edf: windows=900 pre=228 inter=0 invalid=0
+chb16_17.edf: windows=900 pre=0 inter=0 invalid=0
+{
+ "windows_saved": 10201,
+ "preictal": 1343,
+ "interictal": 8858,
+ "edges_per_graph": {
+  "mean": 13.768356043525145,
+  "min": 2,
+  "max": 102,
+  "graphs_without_edges": 0
+ },
+ "feature_finite": true,
+ "invalid_windows_removed": 0,
+ "invalid_reasons": {
+  "raw_constant_channel": 0,
+  "filtered_flat": 0,
+  "nonfinite": 0,
+  "raw_constant_only": 0
+ },
+ "saved_windows_with_raw_constant_channel": 0
+}

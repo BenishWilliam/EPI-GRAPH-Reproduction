@@ -4,7 +4,7 @@ This repository is an **independent reproduction** of the method described in:
 
 > B. William, M. Munwer, R. Haider, A. Rauf, M. Hussain. "EPI-GRAPH: An Adaptive and Explainable Graph Neural Network Framework for Personalized Epileptic Seizure Prediction Using EEG Signals." *The Asian Bulletin of Big Data Management* 6(1):582-597, 2026. doi:[10.62019/grjjx660](https://doi.org/10.62019/grjjx660)
 
-The method was rebuilt from the paper's text, on the public CHB-MIT Scalp EEG Database, under a written specification with every unspecified value decided and recorded before any training. **It does not reproduce the paper's headline result: the paper's 0.88 F1 target was not reached by any subject.**
+
 
 ## Main result
 
